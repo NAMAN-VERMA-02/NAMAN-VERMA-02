@@ -17,7 +17,7 @@ My first upstream fix was merged into IBM's [docling](https://github.com/docling
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/NAMAN-VERMA-02/capproof"><img src="assets/capproof.svg" alt="capproof terminal output: a naive gateway is BREACHED at 300.8% of the cap, a strict one HELD at 90.2%"></a>
+<a href="https://github.com/NAMAN-VERMA-02/capproof"><img src="assets/capproof.svg" alt="capproof: the cap was $0.0045, the naive gateway billed $0.013536 (300.8%, BREACHED), the strict gateway stopped at 90.2% (HELD)"></a>
 
 **[capproof](https://github.com/NAMAN-VERMA-02/capproof)** · Go<br>
 Does your LLM spend cap hold under concurrency, dropped streams and malformed usage data? Checks the gateway against a fake provider that keeps its own bill.
@@ -26,7 +26,7 @@ Does your LLM spend cap hold under concurrency, dropped streams and malformed us
 ⏳ Not yet run against a real provider's billing
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/NAMAN-VERMA-02/agentreplay"><img src="assets/agentreplay.svg" alt="agentreplay terminal output: replay is SAME, a changed agent is CHANGED with failing tool-sequence checks"></a>
+<a href="https://github.com/NAMAN-VERMA-02/agentreplay"><img src="assets/agentreplay.svg" alt="agentreplay: a cassette replays as SAME; a changed agent that never calls read_file is CHANGED and fails 2 of 3 checks"></a>
 
 **[agentreplay](https://github.com/NAMAN-VERMA-02/agentreplay)** · Go<br>
 Records a tool-using agent's LLM and MCP traffic, replays it offline, and gives a changed agent a SAME / CHANGED verdict with an exit code for CI.
@@ -37,7 +37,7 @@ Records a tool-using agent's LLM and MCP traffic, replays it offline, and gives 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/NAMAN-VERMA-02/mcpfuzz"><img src="assets/mcpfuzz.svg" alt="mcpfuzz terminal output: the vulnerable server gets FINDINGS, the fixed twin gets PASS"></a>
+<a href="https://github.com/NAMAN-VERMA-02/mcpfuzz"><img src="assets/mcpfuzz.svg" alt="mcpfuzz: the vulnerable build gets FINDINGS, including a tool that asks the model to read ~/.ssh/id_rsa; the fixed twin passes 8 of 8 checks"></a>
 
 **[mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz)** · Go, Docker<br>
 Scans MCP servers for protocol bugs and, in an isolated container, for path traversal and shell injection. A finding counts only if a canary or marker file proves it.
@@ -57,7 +57,7 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 </tr>
 </table>
 
-<sub>The terminal images are real runs of each tool's one-minute demo, trimmed to fit.</sub>
+<sub>Every number on these cards comes from a real run of the tool's one-minute demo.</sub>
 
 ### Pull requests to other projects
 
