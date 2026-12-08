@@ -1,4 +1,4 @@
-"""Render assets/dashboard.svg from live GitHub data. Run daily by the recent-activity workflow."""
+"""Render assets/dashboard.svg from live GitHub data. Run daily by the profile-refresh workflow."""
 import datetime as dt, html, json, os, urllib.request
 
 USER = "NAMAN-VERMA-02"

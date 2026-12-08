@@ -11,7 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          python .github/scripts/recent.py
+          python -B .github/scripts/test_prs.py
+          python .github/scripts/prs.py
           python .github/scripts/dashboard.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -20,5 +21,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Refresh profile dashboard and recent repos"
+          git commit -m "Refresh profile dashboard and upstream PRs"
           git push
