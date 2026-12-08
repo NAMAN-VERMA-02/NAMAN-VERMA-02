@@ -2,13 +2,13 @@
   <img src="assets/header.svg" alt="Naman Verma: backend engineering, AI infrastructure, security testing" width="100%">
 </p>
 
-<p align="center"><samp>
-  <a href="https://portfolio-naman-fbbb.vercel.app">portfolio</a> ·
-  <a href="https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf">résumé</a> ·
-  <a href="https://www.linkedin.com/in/naman-verma-851545328">linkedin</a> ·
-  <a href="https://portfolio-naman-fbbb.vercel.app/contact">contact</a> ·
-  open to internships
-</samp></p>
+<p align="center">
+  <a href="https://portfolio-naman-fbbb.vercel.app"><img src="assets/key-portfolio.svg" width="104" alt="Portfolio"></a>
+  <a href="https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf"><img src="assets/key-resume.svg" width="104" alt="Résumé (PDF)"></a>
+  <a href="https://www.linkedin.com/in/naman-verma-851545328"><img src="assets/key-linkedin.svg" width="104" alt="LinkedIn"></a>
+  <a href="https://portfolio-naman-fbbb.vercel.app/contact"><img src="assets/key-contact.svg" width="104" alt="Contact"></a>
+  <br><samp>open to internships</samp>
+</p>
 
 I build tools that check whether systems hold up when things go wrong: LLM spend caps under concurrency, AI agents after a code change, MCP servers against path traversal and shell injection. Each project says what it has verified and what it hasn't yet.
 
