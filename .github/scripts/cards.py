@@ -1,4 +1,4 @@
-"""Draw the flagship poster cards and keycap link buttons into assets/. Run: python .github/scripts/cards.py assets
+"""Draw the flagship poster cards and keycap link buttons into assets/. Run: python .github/scripts/cards.py assets"""
 import sys
 
 OUT = sys.argv[1]
