@@ -143,11 +143,11 @@ My copies of SELLABLE, Browser-s-Agent and Roof on this profile are forks used t
 ### ⚡ Recently active
 
 <!--RECENT:START-->
+- 🔨 **[coichase](https://github.com/NAMAN-VERMA-02/coichase)**: Collect and check vendors' certificates of insurance (ACORD 25) for small contractors: upload, auto-read, red/yellow/green check. <sub>· pushed 2026-12-08</sub>
 - 🔨 **[portfolio](https://github.com/NAMAN-VERMA-02/portfolio)**: My personal portfolio: editorial design, page transitions and smooth scroll. React 18 + Vite, deployed on Vercel. <sub>· pushed 2026-11-30</sub>
 - 🔨 **[snapfind](https://github.com/NAMAN-VERMA-02/snapfind)**: Search your screenshots by the text in them. OCR + SQLite FTS5 + a bundled embedding model, fully offline. Top-3: 89/100 hybrid, 95/100 semantic on a labelled eval. <sub>· pushed 2026-11-30</sub>
 - 🔨 **[subwatch](https://github.com/NAMAN-VERMA-02/subwatch)**: Find the subscriptions and free trials draining your money, from Gmail and Indian bank SMS, locally. Every reminder states the loss in rupees. <sub>· pushed 2026-11-30</sub>
 - 🔨 **[oweit](https://github.com/NAMAN-VERMA-02/oweit)**: Finds the promises you made in WhatsApp chats and email, and reminds you gently: one digest a day, never while you're busy. <sub>· pushed 2026-11-30</sub>
-- 🔨 **[clipmind](https://github.com/NAMAN-VERMA-02/clipmind)**: Clipboard history for Windows you search by meaning. Never stores secrets, encrypted behind Windows Hello, zero network code. <sub>· pushed 2026-11-30</sub>
 <!--RECENT:END-->
 
 ### 📊 GitHub analytics
