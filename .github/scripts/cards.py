@@ -244,3 +244,109 @@ for i, (name, accent) in enumerate((("portfolio", "#58a6ff"), ("résumé", "#f2b
            ".led{animation:b 1.4s steps(1) infinite}@keyframes b{50%{opacity:.2}}")
     save(f"key-{'resume' if name == 'résumé' else name}.svg", svg(name, k, css, 200, 200))
 print("ok")
+
+
+# ---------------- project tiles (720x400), each with its own accent and motif ----------------
+def tile(slug, name, lines, chips, accent, motif, css=""):
+    b = [f'<defs><radialGradient id="g" cx=".85" cy=".1" r=".7"><stop offset="0" stop-color="{accent}" stop-opacity=".22"/>'
+         f'<stop offset="1" stop-color="{accent}" stop-opacity="0"/></radialGradient></defs>',
+         '<rect x="1" y="1" width="718" height="398" rx="22" fill="#161b22" stroke="#30363d" stroke-width="2"/>',
+         '<rect x="1" y="1" width="718" height="398" rx="22" fill="url(#g)"/>',
+         f'<rect x="40" y="1" width="120" height="6" rx="3" fill="{accent}"/>',
+         motif, t(40, 104, name, 56, "#e6edf3", SANS, 800)]
+    b += [t(40, 160 + i * 38, ln, 27, "#c9d1d9") for i, ln in enumerate(lines)]
+    x, y = 40, 258
+    for ch in chips:
+        w = len(ch) * 12.2 + 40
+        if x + w > 690:
+            x, y = 40, y + 58
+        b += [f'<rect x="{x}" y="{y}" width="{w:.0f}" height="44" rx="22" fill="{accent}" fill-opacity=".12" '
+              f'stroke="{accent}" stroke-opacity=".6" stroke-width="2"/>', t(x + 20, y + 30, ch, 22, accent, SANS, 600)]
+        x += w + 12
+    save(f"tile-{slug}.svg", svg(name + ": " + " ".join(lines), b, css, 720, 400))
+
+
+qr = [(r, c) for r in range(7) for c in range(7)
+      if (r < 2 and c < 2) or (r < 2 and c > 4) or (r > 4 and c < 2) or (r * 7 + c) * 37 % 11 < 5]
+tile("tabletap", "TableTap", ["QR restaurant ordering with a", "real-time kitchen display."],
+     ["solo", "51 tests in CI", "live demo"], "#ff7a59",
+     "".join(f'<rect x="{570 + c * 16}" y="{30 + r * 16}" width="13" height="13" rx="2" fill="#ff7a59"/>' for r, c in qr)
+     + '<rect x="562" y="30" width="128" height="3" fill="#fff" opacity=".7" class="scan"/>',
+     ".scan{animation:sc 2.2s ease-in-out infinite alternate}@keyframes sc{to{transform:translateY(108px)}}")
+tile("scamcheck", "ScamCheck", ["English + Hinglish scam detection", "research, with an adversarial lab."],
+     ["synthetic data only", "9/12 → 4/16 on another author's messages"], "#f5b942",
+     '<path d="M568 36h112a14 14 0 0 1 14 14v58a14 14 0 0 1-14 14h-70l-26 22v-22h-16a14 14 0 0 1-14-14V50a14 14 0 0 1 14-14z" '
+     'fill="#f5b942" fill-opacity=".14" stroke="#f5b942" stroke-width="4"/>'
+     '<g class="pulse"><rect x="619" y="52" width="10" height="38" rx="5" fill="#f5b942"/>'
+     '<circle cx="624" cy="103" r="6" fill="#f5b942"/></g>',
+     ".pulse{animation:p 1.4s ease-in-out infinite}@keyframes p{50%{opacity:.3}}")
+arc = "M560 132 Q625 20 690 132"
+tile("setu", "SETU", ["Federated, privacy-preserving", "alumni network."],
+     ["hackathon team of 6", "mine: college node + privacy probe", "live"], "#a371f7",
+     f'<path d="{arc}" fill="none" stroke="#a371f7" stroke-width="4"/><path d="M548 132H702" stroke="#a371f7" stroke-width="4"/>'
+     + "".join(f'<path d="M{x} 132V{y}" stroke="#a371f7" stroke-width="2" opacity=".6"/>' for x, y in ((592, 94), (625, 77), (658, 94)))
+     + "".join(f'<circle cx="{x}" cy="132" r="8" fill="#161b22" stroke="#a371f7" stroke-width="4"/>' for x in (560, 690))
+     + f'<circle r="7" fill="#e6edf3"><animateMotion dur="2.6s" repeatCount="indefinite" path="{arc}"/></circle>')
+tile("netrashield", "NetraShield", ["Privacy-preserving browser agent", "for SIH problem 26171."],
+     ["SIH team member", "my PR #21: on-device redaction · merged"], "#39c5cf",
+     '<g class="blink" style="transform-origin:625px 84px"><path d="M555 84Q625 20 695 84Q625 148 555 84Z" fill="#39c5cf" '
+     'fill-opacity=".12" stroke="#39c5cf" stroke-width="4"/><circle cx="625" cy="84" r="24" fill="#39c5cf"/>'
+     '<circle cx="625" cy="84" r="10" fill="#161b22"/></g><rect x="596" y="72" width="58" height="22" rx="3" fill="#0d1117" class="bar"/>',
+     ".blink{animation:bk 4s infinite}@keyframes bk{0%,92%,100%{transform:none}96%{transform:scaleY(.1)}}"
+     ".bar{animation:br 4s infinite}@keyframes br{0%,40%{opacity:0}50%,85%{opacity:1}95%,100%{opacity:0}}")
+tile("sellable", "SELLABLE", ["Security gateway and MCP server", "for AI commerce."],
+     ["team member", "my PR #22: audit log + client config · merged"], "#db61a2",
+     '<g class="sway" style="transform-origin:600px 40px"><path d="M590 36h58l40 40-58 58-40-40z" fill="#db61a2" fill-opacity=".14" '
+     'stroke="#db61a2" stroke-width="4" stroke-linejoin="round"/><circle cx="608" cy="54" r="7" fill="none" stroke="#db61a2" '
+     'stroke-width="4"/><path d="M622 86l12 12 22-24" fill="none" stroke="#db61a2" stroke-width="6" stroke-linecap="round" '
+     'stroke-linejoin="round"/></g>',
+     ".sway{animation:sw 3s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}")
+
+# toolbox as a periodic table
+ELEMENTS = [("Go", "Go", "#00add8"), ("Py", "Python", "#4b8bbe"), ("Ts", "TypeScript", "#3178c6"),
+            ("Nd", "Node.js", "#5fa04e"), ("Fa", "FastAPI", "#00a393"), ("Re", "React", "#61dafb"),
+            ("Nx", "Next.js", "#e6edf3"), ("Mg", "MongoDB", "#47a248"), ("Pg", "Postgres", "#6d8fe8"),
+            ("Sb", "Supabase", "#3ecf8e"), ("Dk", "Docker", "#2496ed"), ("Ga", "Actions", "#2088ff")]
+tb = ['<rect x="1" y="1" width="718" height="398" rx="22" fill="#161b22" stroke="#30363d" stroke-width="2"/>',
+      t(40, 78, "Toolbox", 48, "#e6edf3", SANS, 800), t(680, 78, "the periodic table I build with", 22, "#8b949e", anchor="end")]
+for i, (sym, nm, col) in enumerate(ELEMENTS):
+    x, y = 40 + (i % 6) * 108, 112 + (i // 6) * 136
+    tb.append(f'<g class="el" style="animation-delay:{i * .08:.2f}s"><rect x="{x}" y="{y}" width="98" height="124" rx="12" '
+              f'fill="{col}" fill-opacity=".12" stroke="{col}" stroke-opacity=".7" stroke-width="2"/>'
+              + t(x + 10, y + 24, str(i + 1), 16, col, MONO, 700) + t(x + 49, y + 80, sym, 42, col, SANS, 800, "middle")
+              + t(x + 49, y + 110, nm, 15, "#c9d1d9", SANS, 600, "middle") + "</g>")
+save("tile-toolbox.svg", svg("Toolbox: " + ", ".join(n for _, n, _ in ELEMENTS), tb,
+                             ".el{animation:el .5s ease-out both}@keyframes el{from{opacity:0;transform:translateY(12px)}}", 720, 400))
+
+# ---------------- achievements strip ----------------
+GLYPHS = {
+    "cup": '<path d="M-16 -18h32v10a16 16 0 0 1-32 0zM-16 -12h-8a8 8 0 0 0 8 12M16 -12h8a8 8 0 0 1-8 12M0 8v8M-10 18h20" '
+           'fill="none" stroke="C" stroke-width="4" stroke-linecap="round"/>',
+    "mic": '<rect x="-8" y="-22" width="16" height="28" rx="8" fill="none" stroke="C" stroke-width="4"/>'
+           '<path d="M-16 -2a16 16 0 0 0 32 0M0 14v8M-9 22h18" fill="none" stroke="C" stroke-width="4" stroke-linecap="round"/>',
+    "bulb": '<path d="M-9 10a17 17 0 1 1 18 0v6h-18z" fill="none" stroke="C" stroke-width="4" stroke-linejoin="round"/>'
+            '<path d="M-7 22h14" stroke="C" stroke-width="4" stroke-linecap="round"/>',
+    "nichi": f'<text y="14" font-family="{SANS}" font-size="38" font-weight="700" fill="C" text-anchor="middle">日</text>',
+    "cert": '<rect x="-20" y="-18" width="40" height="28" rx="4" fill="none" stroke="C" stroke-width="4"/>'
+            '<circle cx="8" cy="12" r="7" fill="C"/><path d="M-12 -8h18M-12 0h10" stroke="C" stroke-width="3"/>',
+    "heart": '<path d="M0 18-18 0a10 10 0 0 1 18-14 10 10 0 0 1 18 14z" fill="none" stroke="C" stroke-width="4" '
+             'stroke-linejoin="round"/>',
+}
+ACH = [("cup", "#ff9933", "SIH ×2", ["Smart India Hackathon", "KIET round, 2 years"]),
+       ("mic", "#a371f7", "CodeX 3.0", ["built Abhed, demoed", "on the main stage"]),
+       ("bulb", "#f2cc60", "InnTech", ["selected at the", "department level"]),
+       ("nichi", "#ff6b81", "JLPT N5", ["Japanese-Language", "Proficiency Test"]),
+       ("cert", "#58a6ff", "Infosys", ["Springboard: NoSQL,", "Spring 5 (Nov 2025)"]),
+       ("heart", "#3fb950", "Volunteer", ["helped run a", "local event"])]
+ac = ['<rect x="1" y="1" width="1438" height="338" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>',
+      t(56, 70, "ACHIEVEMENTS", 26, "#8b949e", MONO, 700, extra='letter-spacing="5"')]
+for i, (g, col, title, lines) in enumerate(ACH):
+    x = 56 + i * 222
+    ac.append(f'<g class="a" style="animation-delay:{i * .12:.2f}s">'
+              f'<circle cx="{x + 40}" cy="150" r="40" fill="{col}" fill-opacity=".12" stroke="{col}" stroke-width="3"/>'
+              f'<g transform="translate({x + 40} 150)">{GLYPHS[g].replace("C", col)}</g>'
+              + t(x, 236, title, 30, "#e6edf3", SANS, 800)
+              + "".join(t(x, 272 + j * 30, ln, 19, "#8b949e") for j, ln in enumerate(lines)) + "</g>")
+save("achievements.svg", svg("Achievements: " + "; ".join(f"{a[2]}: {' '.join(a[3])}" for a in ACH), ac,
+                             ".a{animation:a .6s ease-out both}@keyframes a{from{opacity:0;transform:translateY(16px)}}", 1440, 340))
+print("tiles ok")

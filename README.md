@@ -59,9 +59,12 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 
 <sub>Every number on these cards comes from a real run of the tool's one-minute demo.</sub>
 
-### Pull requests to other projects
+### Open source
 
-<sub>Rebuilt every day from GitHub by this repo's workflow. Closed PRs and PRs I merged myself are left out.</sub>
+<img src="assets/oss.svg" width="100%" alt="My pull requests to other projects: merged by maintainers and waiting for review. Redrawn every day from GitHub.">
+
+<details>
+<summary>Links to each pull request <sub>(rebuilt daily; closed PRs and PRs I merged myself are left out)</sub></summary>
 
 <!--PRS:START-->
 **Merged by the project's maintainers**
@@ -78,17 +81,26 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 - **[docling-project/docling-jobkit](https://github.com/docling-project/docling-jobkit)** [#293](https://github.com/docling-project/docling-jobkit/pull/293) Render worksheet names as headings in Markdown export <sub>· opened 2026-11-25</sub>
 <!--PRS:END-->
 
-### Other work
+</details>
 
-| Project | What | My part / evidence |
-|---|---|---|
-| [TableTap](https://github.com/NAMAN-VERMA-02/tabletap) · [live](https://tabletap-blush-phi.vercel.app) | QR restaurant ordering with a real-time kitchen display | Solo. 51 API and real-time tests against in-memory MongoDB in CI. |
-| [ScamCheck](https://github.com/NAMAN-VERMA-02/scamcheck) | English and Hinglish scam detection research | Solo, synthetic data only. Baselines with confidence intervals and a 14-transform adversarial lab. Reports its failures: the rule engine fell from 9/12 to 4/16 on another author's messages. |
-| [SETU](https://github.com/NAMAN-VERMA-02/setu) · [live](https://setu-live-five.vercel.app) | Federated, privacy-preserving alumni network | Hackathon team of 6. I committed the college node (`node/`), the round-2 architecture docs and the privacy probe. |
-| [NetraShield](https://github.com/Gauravkkaushal/Browser-s-Agent) | Privacy-preserving browser agent (SIH problem 26171) | SIH team member. On-device image redaction, face/QR masking and send guardrails ([#21](https://github.com/Gauravkkaushal/Browser-s-Agent/pull/21), merged). |
-| [SELLABLE](https://github.com/HarshDubey23/SELLABLE) | Security gateway and MCP server for AI commerce | Team member. Audit log, LlamaIndex example and client config ([#22](https://github.com/HarshDubey23/SELLABLE/pull/22), merged). |
+### More work
 
-My copies of SELLABLE, Browser-s-Agent and Roof are forks used to send PRs; those projects belong to their teams.
+<p align="center">
+  <a href="https://github.com/NAMAN-VERMA-02/tabletap"><img src="assets/tile-tabletap.svg" width="49%" alt="TableTap: QR restaurant ordering with a real-time kitchen display. Solo, 51 tests in CI, live demo."></a>
+  <a href="https://github.com/NAMAN-VERMA-02/scamcheck"><img src="assets/tile-scamcheck.svg" width="49%" alt="ScamCheck: English and Hinglish scam detection research. Synthetic data only; the rule engine fell from 9/12 to 4/16 on another author's messages."></a>
+  <a href="https://github.com/NAMAN-VERMA-02/setu"><img src="assets/tile-setu.svg" width="49%" alt="SETU: federated, privacy-preserving alumni network. Hackathon team of 6; I committed the college node and the privacy probe."></a>
+  <a href="https://github.com/Gauravkkaushal/Browser-s-Agent"><img src="assets/tile-netrashield.svg" width="49%" alt="NetraShield: privacy-preserving browser agent for SIH problem 26171. Team member; my PR #21 with on-device redaction was merged."></a>
+  <a href="https://github.com/HarshDubey23/SELLABLE"><img src="assets/tile-sellable.svg" width="49%" alt="SELLABLE: security gateway and MCP server for AI commerce. Team member; my PR #22 was merged."></a>
+  <img src="assets/tile-toolbox.svg" width="49%" alt="Toolbox: Go, Python, TypeScript, Node.js, FastAPI, React, Next.js, MongoDB, Postgres, Supabase, Docker, GitHub Actions.">
+</p>
+
+<sub>Live: [TableTap](https://tabletap-blush-phi.vercel.app) · [SETU](https://setu-live-five.vercel.app) · [tokentax](https://naman-verma-02.github.io/tokentax/). My copies of SELLABLE, Browser-s-Agent and Roof are forks used to send PRs; those projects belong to their teams.</sub>
+
+### At a glance
+
+<img src="assets/dashboard.svg" width="100%" alt="Live GitHub metrics: repositories, contributions, commits, merged PRs, flagship CI, top languages and streaks. Redrawn daily.">
+
+<img src="assets/achievements.svg" width="100%" alt="Achievements: Smart India Hackathon KIET round cleared twice; CodeX 3.0, built Abhed and demoed on the main stage; InnTech, selected at department level; JLPT N5; Infosys Springboard certificates in NoSQL and Spring 5; event volunteer.">
 
 ### How I work
 
@@ -96,27 +108,6 @@ My copies of SELLABLE, Browser-s-Agent and Roof are forks used to send PRs; thos
 - Explicit limitations over inflated metrics.
 - Tests that try to break the system, not just the happy path.
 - Clear ownership: I say which parts of a team project are mine.
-
-<sub>Go · Python (FastAPI, pytest) · TypeScript / Node (Express, React, Next.js) · MongoDB · Postgres · Docker · GitHub Actions</sub>
-
-<details>
-<summary><b>Achievements</b></summary>
-<br>
-
-- **Smart India Hackathon:** team cleared KIET's internal round in two separate years.
-- **CodeX 3.0 Hack Arena** (Hackingly × PIET, Oct 2026): built Abhed, an accountability layer for AI agents (PS5: AI Agent Governance), and demoed it on the main stage.
-- **InnTech:** project selected at the departmental level.
-- **JLPT N5:** passed the Japanese-Language Proficiency Test, level N5.
-- **Infosys Springboard** (Nov 2025): Introduction to NoSQL Databases · Spring 5 in 7 Days.
-- Volunteered at a local event.
-
-</details>
-
-<details>
-<summary><b>Live GitHub metrics</b> <sub>(drawn daily from the GitHub API by this repo)</sub></summary>
-<br>
-<img src="assets/dashboard.svg" alt="Live GitHub metrics: repositories, contributions, commits, merged PRs, flagship CI, top languages and streaks" width="100%">
-</details>
 
 <p align="center">
   <img src="assets/crew.svg" alt="Three original robot mascots: building, testing, breaking things on purpose" width="70%">
