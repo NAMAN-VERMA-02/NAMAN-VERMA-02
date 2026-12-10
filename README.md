@@ -69,6 +69,7 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 <!--PRS:START-->
 **Merged by the project's maintainers**
 
+- **[Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)** [#866](https://github.com/Sagargupta16/awesome-mcp-servers/pull/866) Add mcpfuzz to Security <sub>· merged 2026-12-10</sub>
 - **[Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)** [#867](https://github.com/Sagargupta16/awesome-mcp-servers/pull/867) Add agentreplay to Testing & QA <sub>· merged 2026-12-09</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#183](https://github.com/theochem/AtomDB/pull/183) Fix the total radial density derivatives in the hci dataset script <sub>· merged 2026-12-09</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#182](https://github.com/theochem/AtomDB/pull/182) Treat integer-valued float charges as integers in make_promolecule <sub>· merged 2026-12-08</sub>
@@ -79,7 +80,9 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 
 **Waiting for review**
 
-- **[Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)** [#866](https://github.com/Sagargupta16/awesome-mcp-servers/pull/866) Add mcpfuzz to Security <sub>· opened 2026-12-09</sub>
+- **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5612](https://github.com/aboutcode-org/scancode-toolkit/pull/5612) Detect copyrights with "YEAR to present" year ranges <sub>· opened 2026-12-10</sub>
+- **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5611](https://github.com/aboutcode-org/scancode-toolkit/pull/5611) Detect "The PNG Reference Library Authors" as a copyright holder <sub>· opened 2026-12-10</sub>
+- **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5610](https://github.com/aboutcode-org/scancode-toolkit/pull/5610) Detect holder in "Copyright (c) OASIS Open 2016" #5609 <sub>· opened 2026-12-10</sub>
 - **[theochem/grid](https://github.com/theochem/grid)** [#367](https://github.com/theochem/grid/pull/367) Fix the interpolated gradient on the z-axis through an AtomGrid center <sub>· opened 2026-12-08</sub>
 - **[docling-project/docling-jobkit](https://github.com/docling-project/docling-jobkit)** [#302](https://github.com/docling-project/docling-jobkit/pull/302) Report document counters in task processing_meta <sub>· opened 2026-12-08</sub>
 - **[theochem/iodata](https://github.com/theochem/iodata)** [#447](https://github.com/theochem/iodata/pull/447) Use the WFN conventions for the decontracted basis in WFN and WFX dumps <sub>· opened 2026-11-30</sub>
