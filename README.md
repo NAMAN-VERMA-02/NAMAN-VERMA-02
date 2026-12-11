@@ -80,6 +80,9 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 
 **Waiting for review**
 
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#190](https://github.com/theochem/AtomDB/pull/190) Skip species without an energy when building a promolecule by linprog <sub>· opened 2026-12-11</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#189](https://github.com/theochem/AtomDB/pull/189) Leave bare nuclei out of Promolecule ip, mu and eta <sub>· opened 2026-12-11</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#188](https://github.com/theochem/AtomDB/pull/188) Sum the spin numbers of the atoms in Promolecule.nspin <sub>· opened 2026-12-11</sub>
 - **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5612](https://github.com/aboutcode-org/scancode-toolkit/pull/5612) Detect copyrights with "YEAR to present" year ranges <sub>· opened 2026-12-10</sub>
 - **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5611](https://github.com/aboutcode-org/scancode-toolkit/pull/5611) Detect "The PNG Reference Library Authors" as a copyright holder <sub>· opened 2026-12-10</sub>
 - **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5610](https://github.com/aboutcode-org/scancode-toolkit/pull/5610) Detect holder in "Copyright (c) OASIS Open 2016" #5609 <sub>· opened 2026-12-10</sub>
