@@ -12,4 +12,7 @@ pr = {"repo": "a/b", "number": 1, "url": "https://x", "title": "fix: drop <a> & 
 assert "Drop &lt;a> & co" in row(pr)
 xml.dom.minidom.parseString(render_svg([pr], [pr]))  # titles with < and & must still give valid SVG
 xml.dom.minidom.parseString(render_svg([pr], []))
+card = render_svg([pr], [pr] * 7)
+assert "+ 2 more waiting for review" in card and "7 in review" in card
+xml.dom.minidom.parseString(card)
 print("ok")

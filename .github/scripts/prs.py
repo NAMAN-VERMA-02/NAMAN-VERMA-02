@@ -1,5 +1,8 @@
 """Rebuild my pull requests to other people's repos: the README list between PRS markers and assets/oss.svg."""
-import html, json, os, re, urllib.request
+import html, json, os, re, sys, urllib.request
+
+sys.path.insert(0, os.path.dirname(__file__))
+from theme import light
 
 USER = "NAMAN-VERMA-02"
 SANS = "'Segoe UI',Inter,-apple-system,'Helvetica Neue',Arial,sans-serif"
@@ -32,11 +35,12 @@ def row(pr):
             f"{clean_title(pr['title']).replace('<', '&lt;')} <sub>· {pr['note']}</sub>")
 
 
-def render_svg(merged, open_):
-    """GitHub-style card: one row per PR, merged first. Each PR is a dict with repo, number, title, note."""
+def render_svg(merged, open_, show_open=5):
+    """GitHub-style card: one row per PR, merged first, then the newest open ones. Each PR is a dict with repo, number, title, note."""
     e = html.escape
-    rows = [("MERGED BY THE PROJECT'S MAINTAINERS", "#a371f7", merged), ("WAITING FOR REVIEW", "#3fb950", open_)]
-    h = 150 + sum(60 + 92 * len(prs) for _, _, prs in rows if prs) + 20
+    rows = [("MERGED BY THE PROJECT'S MAINTAINERS", "#a371f7", merged), ("WAITING FOR REVIEW", "#3fb950", open_[:show_open])]
+    hidden = len(open_) - len(rows[1][2])
+    h = 150 + sum(60 + 92 * len(prs) for _, _, prs in rows if prs) + 20 + (56 if hidden else 0)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 {h}" width="1440" height="{h}" role="img" '
          f'aria-label="Pull requests to other projects: {len(merged)} merged by maintainers, {len(open_)} waiting for review">',
          '<style>.r{opacity:0;animation:in .5s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-14px)}'
@@ -70,6 +74,9 @@ def render_svg(merged, open_):
                      f'<text x="1384" y="{y + 26}" font-family="{MONO}" font-size="22" fill="{color}" text-anchor="end">'
                      f'{e(pr["note"])}</text></g>')
             y, n = y + 92, n + 1
+    if hidden:
+        o.append(f'<text x="124" y="{y + 30}" font-family="{SANS}" font-size="24" fill="#8b949e">+ {hidden} more waiting for review '
+                 '· every link is in the list below</text>')
     return "".join(o) + "</svg>\n"
 
 
@@ -98,7 +105,9 @@ def main():
     new, n = re.subn(r"<!--PRS:START-->.*?<!--PRS:END-->", lambda _: block, text, flags=re.S)
     assert n == 1, "PRS markers not found exactly once"
     open("README.md", "w", encoding="utf-8", newline="\n").write(new)
-    open("assets/oss.svg", "w", encoding="utf-8", newline="\n").write(render_svg(merged, open_))
+    card = render_svg(merged, open_)
+    open("assets/oss.svg", "w", encoding="utf-8", newline="\n").write(card)
+    open("assets/oss-light.svg", "w", encoding="utf-8", newline="\n").write(light(card))
     print(f"{len(merged)} merged, {len(open_)} open")
 
 
