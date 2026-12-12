@@ -24,7 +24,7 @@ def svg(label, body, css="", w=1440, h=900):
 
 def save(name, text):
     open(f"{OUT}/{name}", "w", encoding="utf-8", newline="\n").write(text)
-    if name.startswith(("tile-", "achievements")):  # panel cards get a light twin; the poster cards keep their own look
+    if name.startswith(("tile-", "achievements", "key-")):  # panel cards get a light twin; the poster cards keep their own look
         open(f"{OUT}/{name[:-4]}-light.svg", "w", encoding="utf-8", newline="\n").write(light(text))
 
 
@@ -234,7 +234,7 @@ for i, (name, accent) in enumerate((("portfolio", "#58a6ff"), ("résumé", "#f2b
          '<stop offset="1" stop-color="#0b0d10"/></linearGradient>'
          '<filter id="bl" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="7"/></filter></defs>',
          f'<ellipse cx="100" cy="184" rx="84" ry="10" fill="{accent}" opacity=".55" filter="url(#bl)" class="glow"/>',
-         '<rect x="12" y="26" width="176" height="158" rx="28" fill="url(#side)" stroke="#000" stroke-opacity=".6"/>',
+         '<rect x="12" y="26" width="176" height="158" rx="28" fill="url(#side)" stroke="#000000" stroke-opacity=".6"/>',
          '<g class="cap">',
          '<rect x="26" y="12" width="148" height="140" rx="22" fill="url(#top)" stroke="#4b535e" stroke-width="2"/>',
          '<path d="M44 14H156" stroke="#fff" stroke-opacity=".18" stroke-width="3" stroke-linecap="round"/>',

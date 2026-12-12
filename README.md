@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-naman-fbbb.vercel.app"><img src="assets/key-portfolio.svg" width="104" alt="Portfolio"></a>
-  <a href="https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf"><img src="assets/key-resume.svg" width="104" alt="Résumé (PDF)"></a>
-  <a href="https://www.linkedin.com/in/naman-verma-851545328"><img src="assets/key-linkedin.svg" width="104" alt="LinkedIn"></a>
-  <a href="https://portfolio-naman-fbbb.vercel.app/contact"><img src="assets/key-contact.svg" width="104" alt="Contact"></a>
+  <a href="https://portfolio-naman-fbbb.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-portfolio.svg"><img src="assets/key-portfolio-light.svg" width="104" alt="Portfolio"></picture></a>
+  <a href="https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-resume.svg"><img src="assets/key-resume-light.svg" width="104" alt="Résumé (PDF)"></picture></a>
+  <a href="https://www.linkedin.com/in/naman-verma-851545328"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-linkedin.svg"><img src="assets/key-linkedin-light.svg" width="104" alt="LinkedIn"></picture></a>
+  <a href="https://portfolio-naman-fbbb.vercel.app/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-contact.svg"><img src="assets/key-contact-light.svg" width="104" alt="Contact"></picture></a>
   <br><samp>open to internships</samp>
 </p>
 
