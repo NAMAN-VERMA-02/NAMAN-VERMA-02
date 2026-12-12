@@ -12,8 +12,10 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           python -B .github/scripts/test_prs.py
+          python -B .github/scripts/test_contrib.py
           python .github/scripts/prs.py
           python .github/scripts/dashboard.py
+          python .github/scripts/contrib.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
