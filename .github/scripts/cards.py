@@ -1,5 +1,8 @@
 """Draw the flagship poster cards and keycap link buttons into assets/. Run: python .github/scripts/cards.py assets"""
-import sys
+import os, sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+from theme import light
 
 OUT = sys.argv[1]
 SERIF = "Georgia,'Times New Roman',Times,serif"
@@ -21,6 +24,8 @@ def svg(label, body, css="", w=1440, h=900):
 
 def save(name, text):
     open(f"{OUT}/{name}", "w", encoding="utf-8", newline="\n").write(text)
+    if name.startswith(("tile-", "achievements")):  # panel cards get a light twin; the poster cards keep their own look
+        open(f"{OUT}/{name[:-4]}-light.svg", "w", encoding="utf-8", newline="\n").write(light(text))
 
 
 # ---------------- capproof: a tilted paper bill with a breach stamp ----------------
