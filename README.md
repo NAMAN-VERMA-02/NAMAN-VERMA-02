@@ -61,7 +61,7 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 
 ### Open source
 
-<img src="assets/oss.svg" width="100%" alt="My pull requests to other projects: merged by maintainers and waiting for review. Redrawn every day from GitHub.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss.svg"><img src="assets/oss-light.svg" width="100%" alt="My pull requests to other projects: merged by maintainers and waiting for review. Redrawn every day from GitHub."></picture>
 
 <details>
 <summary>Links to each pull request <sub>(rebuilt daily; closed PRs and PRs I merged myself are left out)</sub></summary>
@@ -102,12 +102,12 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 ### More work
 
 <p align="center">
-  <a href="https://github.com/NAMAN-VERMA-02/tabletap"><img src="assets/tile-tabletap.svg" width="49%" alt="TableTap: QR restaurant ordering with a real-time kitchen display. Solo, 51 tests in CI, live demo."></a>
-  <a href="https://github.com/NAMAN-VERMA-02/scamcheck"><img src="assets/tile-scamcheck.svg" width="49%" alt="ScamCheck: English and Hinglish scam detection research. Synthetic data only; the rule engine fell from 9/12 to 4/16 on another author's messages."></a>
-  <a href="https://github.com/NAMAN-VERMA-02/setu"><img src="assets/tile-setu.svg" width="49%" alt="SETU: federated, privacy-preserving alumni network. Hackathon team of 6; I committed the college node and the privacy probe."></a>
-  <a href="https://github.com/Gauravkkaushal/Browser-s-Agent"><img src="assets/tile-netrashield.svg" width="49%" alt="NetraShield: privacy-preserving browser agent for SIH problem 26171. Team member; my PR #21 with on-device redaction was merged."></a>
-  <a href="https://github.com/HarshDubey23/SELLABLE"><img src="assets/tile-sellable.svg" width="49%" alt="SELLABLE: security gateway and MCP server for AI commerce. Team member; my PR #22 was merged."></a>
-  <img src="assets/tile-toolbox.svg" width="49%" alt="Toolbox: Go, Python, TypeScript, Node.js, FastAPI, React, Next.js, MongoDB, Postgres, Supabase, Docker, GitHub Actions.">
+  <a href="https://github.com/NAMAN-VERMA-02/tabletap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-tabletap.svg"><img src="assets/tile-tabletap-light.svg" width="49%" alt="TableTap: QR restaurant ordering with a real-time kitchen display. Solo, 51 tests in CI, live demo."></picture></a>
+  <a href="https://github.com/NAMAN-VERMA-02/scamcheck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-scamcheck.svg"><img src="assets/tile-scamcheck-light.svg" width="49%" alt="ScamCheck: English and Hinglish scam detection research. Synthetic data only; the rule engine fell from 9/12 to 4/16 on another author's messages."></picture></a>
+  <a href="https://github.com/NAMAN-VERMA-02/setu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-setu.svg"><img src="assets/tile-setu-light.svg" width="49%" alt="SETU: federated, privacy-preserving alumni network. Hackathon team of 6; I committed the college node and the privacy probe."></picture></a>
+  <a href="https://github.com/Gauravkkaushal/Browser-s-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-netrashield.svg"><img src="assets/tile-netrashield-light.svg" width="49%" alt="NetraShield: privacy-preserving browser agent for SIH problem 26171. Team member; my PR #21 with on-device redaction was merged."></picture></a>
+  <a href="https://github.com/HarshDubey23/SELLABLE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sellable.svg"><img src="assets/tile-sellable-light.svg" width="49%" alt="SELLABLE: security gateway and MCP server for AI commerce. Team member; my PR #22 was merged."></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-toolbox.svg"><img src="assets/tile-toolbox-light.svg" width="49%" alt="Toolbox: Go, Python, TypeScript, Node.js, FastAPI, React, Next.js, MongoDB, Postgres, Supabase, Docker, GitHub Actions."></picture>
 </p>
 
 <sub>Live: [TableTap](https://tabletap-blush-phi.vercel.app) · [SETU](https://setu-live-five.vercel.app) · [tokentax](https://naman-verma-02.github.io/tokentax/). My copies of SELLABLE, Browser-s-Agent and Roof are forks used to send PRs; those projects belong to their teams.</sub>
@@ -120,9 +120,7 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
   <img src="assets/contrib-skyline-light.svg" width="100%" alt="My contribution year, drawn one of three ways at random on each visit: a city skyline with one tower per day, an orbit dial with one spoke per day, or a heart monitor with one beat per week. Redrawn daily from the GitHub API.">
 </picture>
 
-<img src="assets/dashboard.svg" width="100%" alt="Live GitHub metrics: repositories, contributions, commits, merged PRs, flagship CI, top languages and streaks. Redrawn daily.">
-
-<img src="assets/achievements.svg" width="100%" alt="Achievements: Smart India Hackathon KIET round cleared twice; CodeX 3.0, built Abhed and demoed on the main stage; InnTech, selected at department level; JLPT N5; Infosys Springboard certificates in NoSQL and Spring 5; event volunteer.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/achievements.svg"><img src="assets/achievements-light.svg" width="100%" alt="Achievements: Smart India Hackathon KIET round cleared twice; CodeX 3.0, built Abhed and demoed on the main stage; InnTech, selected at department level; JLPT N5; Infosys Springboard certificates in NoSQL and Spring 5; event volunteer."></picture>
 
 ### How I work
 
