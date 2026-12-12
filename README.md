@@ -12,7 +12,7 @@
 
 I build tools that check whether systems hold up when things go wrong: LLM spend caps under concurrency, AI agents after a code change, MCP servers against path traversal and shell injection. Each project says what it has verified and what it hasn't yet.
 
-My first upstream fix was merged into IBM's [docling](https://github.com/docling-project/docling/pull/5462). B.Tech CS at KIET, Ghaziabad, class of 2028.
+Upstream fixes merged into IBM's [docling](https://github.com/docling-project/docling/pull/5462) and theochem's [AtomDB](https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged), with more open in grid, iodata, gbasis and scancode-toolkit. B.Tech CS at KIET, Ghaziabad, class of 2028.
 
 <table>
 <tr>
