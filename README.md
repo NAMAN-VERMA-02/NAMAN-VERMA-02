@@ -43,15 +43,15 @@ Records a tool-using agent's LLM and MCP traffic, replays it offline, and gives 
 Scans MCP servers for protocol bugs and, in an isolated container, for path traversal and shell injection. A finding counts only if a canary or marker file proves it.
 
 ✅ CI flags every planted bug and passes the fixed twin<br>
-⏳ Not yet run on a third-party MCP server
+⏳ Passive scans of 5 reference servers: most findings were the scanner's own mistakes, no server bug confirmed; no active scan yet
 </td>
 <td width="50%" valign="top">
 <a href="https://naman-verma-02.github.io/tokentax/"><img src="https://raw.githubusercontent.com/NAMAN-VERMA-02/tokentax/main/docs/img/hero.png" alt="tokentax: one sentence drawn as one dot per token, 13 in English and 215 in Odia on GPT-4's tokenizer"></a>
 
 **[tokentax](https://github.com/NAMAN-VERMA-02/tokentax)** · Python · [live](https://naman-verma-02.github.io/tokentax/)<br>
-How many more tokens does an Indian language cost than English? 15 languages, 8 real tokenizers, 1,012 human-translated FLORES-200 sentences each.
+How many more tokens does an Indian language cost than English? 15 languages, 10 real tokenizers, 1,012 human-translated FLORES-200 sentences each.
 
-✅ GPT-4o's tokenizer cut Hindi from 4.76× to 1.57× English; Odia still costs up to 12.4×<br>
+✅ GPT-4o's tokenizer cut Hindi from 4.76× to 1.57× English; Odia still costs up to 12.9×<br>
 ⏳ Counts tokens only, not real API bills
 </td>
 </tr>
