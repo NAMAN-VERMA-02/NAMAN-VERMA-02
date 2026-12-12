@@ -114,6 +114,12 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 
 ### At a glance
 
+<a href="https://github.com/NAMAN-VERMA-02/NAMAN-VERMA-02/tree/main/assets"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://naman-contrib.vercel.app/api/contrib?theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://naman-contrib.vercel.app/api/contrib?theme=light">
+  <img src="assets/contrib-skyline-light.svg" width="100%" alt="My contribution year, drawn one of three ways at random on each visit: a city skyline with one tower per day, an orbit dial with one spoke per day, or a heart monitor with one beat per week. Redrawn daily from the GitHub API.">
+</picture></a>
+
 <img src="assets/dashboard.svg" width="100%" alt="Live GitHub metrics: repositories, contributions, commits, merged PRs, flagship CI, top languages and streaks. Redrawn daily.">
 
 <img src="assets/achievements.svg" width="100%" alt="Achievements: Smart India Hackathon KIET round cleared twice; CodeX 3.0, built Abhed and demoed on the main stage; InnTech, selected at department level; JLPT N5; Infosys Springboard certificates in NoSQL and Spring 5; event volunteer.">
