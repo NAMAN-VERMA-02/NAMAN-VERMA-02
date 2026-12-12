@@ -80,6 +80,11 @@ How many more tokens does an Indian language cost than English? 15 languages, 8 
 
 **Waiting for review**
 
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#191](https://github.com/theochem/AtomDB/pull/191) Refuse charges and mults that do not give one entry per atom <sub>· opened 2026-12-11</sub>
+- **[theochem/gbasis](https://github.com/theochem/gbasis)** [#286](https://github.com/theochem/gbasis/pull/286) Parse basis files whose first line is not a comment <sub>· opened 2026-12-11</sub>
+- **[theochem/grid](https://github.com/theochem/grid)** [#372](https://github.com/theochem/grid/pull/372) Raise a clear error when ExpSinh points overflow <sub>· opened 2026-12-11</sub>
+- **[theochem/grid](https://github.com/theochem/grid)** [#371](https://github.com/theochem/grid/pull/371) Compute LogExpSinh points and weights without overflow <sub>· opened 2026-12-11</sub>
+- **[theochem/iodata](https://github.com/theochem/iodata)** [#456](https://github.com/theochem/iodata/pull/456) Load pure H shells written by the Molekel dumper <sub>· opened 2026-12-11</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#190](https://github.com/theochem/AtomDB/pull/190) Skip species without an energy when building a promolecule by linprog <sub>· opened 2026-12-11</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#189](https://github.com/theochem/AtomDB/pull/189) Leave bare nuclei out of Promolecule ip, mu and eta <sub>· opened 2026-12-11</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#188](https://github.com/theochem/AtomDB/pull/188) Sum the spin numbers of the atoms in Promolecule.nspin <sub>· opened 2026-12-11</sub>
