@@ -23,7 +23,11 @@
     .mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace}
     .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
     .name{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;font-size:92px;font-weight:800;letter-spacing:9px}
-    .pill{fill:#0d1117;stroke:#30363d;stroke-width:1.2}
+    .pill{fill:#0d1117;fill-opacity:.72;stroke:#30363d;stroke-width:1.2}
+    .scroll{animation:scroll 9s linear infinite}@keyframes scroll{to{transform:translateY(-98px)}}
+    .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:scaleY(1.06)}}
+    .z{opacity:0;animation:z 2.6s ease-out infinite}@keyframes z{0%{opacity:0;transform:translate(0,0)}30%{opacity:.8}100%{opacity:0;transform:translate(10px,-22px)}}
+    .tw{animation:tw 2.2s steps(2) infinite}@keyframes tw{50%{opacity:.2}}
     .k{fill:#8b949e;font-size:14px;letter-spacing:1px}
     .v{fill:#e6edf3;font-size:14px;font-weight:700;letter-spacing:1px}
     .tag{fill:#e6edf3;font-size:15px;font-weight:600}
@@ -37,9 +41,53 @@
     @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   </style>
 
-  <rect width="1200" height="400" rx="16" fill="#05070a"/>
-  <rect width="1200" height="400" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="400" rx="16" fill="url(#glow)"/>
+  <!-- background: a night-time pixel room, dimmed so the text stays on top -->
+  <clipPath id="room"><rect width="1200" height="400" rx="16"/></clipPath>
+  <clipPath id="scr"><rect x="618" y="150" width="244" height="104"/></clipPath>
+  <g clip-path="url(#room)" shape-rendering="crispEdges">
+    <rect width="1200" height="330" fill="#1a2030"/>
+    <g fill="#161b29"><rect x="0" width="24" height="330"/><rect x="96" width="24" height="330"/><rect x="192" width="24" height="330"/><rect x="288" width="24" height="330"/><rect x="384" width="24" height="330"/><rect x="480" width="24" height="330"/><rect x="576" width="24" height="330"/><rect x="672" width="24" height="330"/><rect x="768" width="24" height="330"/><rect x="864" width="24" height="330"/><rect x="960" width="24" height="330"/><rect x="1056" width="24" height="330"/><rect x="1152" width="24" height="330"/></g>
+    <rect y="330" width="1200" height="70" fill="#3a2a1f"/>
+    <g fill="#2c1f17"><rect y="330" width="1200" height="6"/><rect y="352" width="1200" height="3"/><rect y="376" width="1200" height="3"/><rect x="140" y="336" width="3" height="16"/><rect x="460" y="355" width="3" height="21"/><rect x="780" y="336" width="3" height="16"/><rect x="1020" y="355" width="3" height="21"/></g>
+    <!-- window: night sky, moon, stars -->
+    <rect x="930" y="76" width="200" height="150" fill="#2b2f3a"/>
+    <rect x="940" y="86" width="180" height="130" fill="#0b1026"/>
+    <circle cx="1082" cy="112" r="12" fill="#f4e7b0" shape-rendering="auto"/><circle cx="1088" cy="107" r="11" fill="#0b1026" shape-rendering="auto"/>
+    <g fill="#ffffff"><rect class="tw" x="962" y="104" width="3" height="3"/><rect class="tw" style="animation-delay:1s" x="1010" y="130" width="3" height="3"/><rect class="tw" style="animation-delay:2s" x="990" y="176" width="2" height="2"/><rect class="tw" style="animation-delay:.5s" x="1100" y="170" width="3" height="3"/></g>
+    <rect x="1027" y="86" width="6" height="130" fill="#2b2f3a"/><rect x="940" y="148" width="180" height="6" fill="#2b2f3a"/>
+    <rect x="920" y="226" width="220" height="10" fill="#5a3d2b"/>
+    <!-- shelf with books -->
+    <rect x="60" y="120" width="150" height="8" fill="#5a3d2b"/>
+    <rect x="72" y="88" width="16" height="32" fill="#2f6fbf"/><rect x="90" y="96" width="14" height="24" fill="#3a7d5a"/><rect x="106" y="92" width="12" height="28" fill="#c9a227"/><rect x="120" y="98" width="12" height="22" fill="#8957e5"/>
+    <!-- desk, monitor with scrolling log, lamp, mug -->
+    <rect x="560" y="270" width="380" height="14" fill="#6b4a33"/><rect x="580" y="284" width="12" height="46" fill="#4a3324"/><rect x="908" y="284" width="12" height="46" fill="#4a3324"/>
+    <rect x="606" y="138" width="268" height="128" fill="#3a3f4b"/><rect x="618" y="150" width="244" height="104" fill="#0d1a14"/>
+    <rect x="726" y="266" width="28" height="4" fill="#3a3f4b"/>
+    <g clip-path="url(#scr)" class="mono" font-size="9" fill="#5fd38d" shape-rendering="auto">
+      <g class="scroll">
+        <text x="626" y="166">$ git log --oneline</text><text x="626" y="180">mcpfuzz: isolate meta probes</text><text x="626" y="194">mcpfuzz: summarise real-server results</text><text x="626" y="208">agentreplay: record/replay proxy</text><text x="626" y="222">capproof: budget breach stops the run</text><text x="626" y="236">docling: merged #5462</text><text x="626" y="250">tokentax: token-tax study</text>
+        <text x="626" y="264">$ git log --oneline</text><text x="626" y="278">mcpfuzz: isolate meta probes</text><text x="626" y="292">mcpfuzz: summarise real-server results</text><text x="626" y="306">agentreplay: record/replay proxy</text><text x="626" y="320">capproof: budget breach stops the run</text><text x="626" y="334">docling: merged #5462</text><text x="626" y="348">tokentax: token-tax study</text>
+      </g>
+    </g>
+    <rect x="890" y="200" width="6" height="70" fill="#4a4f5c"/><path d="M868 186h50l-12 20h-26z" fill="#e8c15a"/><path d="M874 206h38l40 64h-118z" fill="#e8c15a" opacity=".07"/>
+    <rect x="830" y="252" width="16" height="18" fill="#d8d2c4"/><rect x="846" y="256" width="5" height="8" fill="#d8d2c4"/>
+    <!-- plant -->
+    <rect x="456" y="296" width="34" height="34" fill="#9a5a3a"/><rect x="471" y="250" width="4" height="46" fill="#2f8f4e"/><rect x="452" y="262" width="20" height="8" fill="#2f8f4e"/><rect x="475" y="248" width="20" height="8" fill="#2f8f4e"/><rect x="475" y="276" width="16" height="7" fill="#2f8f4e"/>
+    <!-- sleeping cat, below the tag pills -->
+    <g transform="translate(0 24)">
+    <g class="cat">
+      <rect x="1030" y="350" width="70" height="20" fill="#e0a05a"/><rect x="1082" y="340" width="26" height="22" fill="#e0a05a"/>
+      <rect x="1084" y="334" width="6" height="6" fill="#e0a05a"/><rect x="1100" y="334" width="6" height="6" fill="#e0a05a"/>
+      <rect x="1040" y="356" width="40" height="3" fill="#c4813f"/><rect x="1004" y="362" width="30" height="6" fill="#c4813f"/>
+      <rect x="1088" y="350" width="6" height="2" fill="#5a3d2b"/><rect x="1098" y="350" width="6" height="2" fill="#5a3d2b"/>
+    </g>
+    <text class="mono z" x="1112" y="326" font-size="16" font-weight="700" fill="#8b949e">z</text>
+    <text class="mono z" style="animation-delay:1.3s" x="1122" y="316" font-size="12" font-weight="700" fill="#8b949e">z</text>
+    </g>
+  </g>
+  <!-- dim the room so the room reads as background -->
+  <rect width="1200" height="400" rx="16" fill="#05070a" opacity=".62"/>
+  <rect width="1200" height="400" rx="16" fill="url(#glow)" opacity=".7"/>
   <rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="none" stroke="#21262d"/>
 
   <!-- status pills -->
@@ -59,7 +107,7 @@
   </g>
 
   <!-- name with a slow light sweep -->
-  <text x="48" y="190" class="name" fill="url(#silver)">NAMAN VERMA</text>
+  <text x="48" y="190" class="name" fill="url(#silver)" fill-opacity=".85">NAMAN VERMA</text>
   <g clip-path="url(#nameclip)"><rect class="sweep" x="0" y="100" width="220" height="110" fill="url(#shine)"/></g>
 
   <text x="52" y="232" class="sans rise" style="animation-delay:.2s" fill="#8b949e" font-size="20" font-weight="600" letter-spacing="4">BACKEND ENGINEERING • AI INFRASTRUCTURE • SECURITY TESTING</text>
