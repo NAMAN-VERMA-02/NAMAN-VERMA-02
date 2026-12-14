@@ -36,10 +36,10 @@ def card(D, user, rows):
          f'<rect width="{W}" height="{H}" rx="20" fill="#070b14"/><rect width="{W}" height="{H}" rx="20" fill="url(#g)"/>',
          f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="20" fill="none" stroke="#1f2a44"/>',
          '<text x="56" y="62" class="m" font-size="14" letter-spacing="4" fill="#8b949e">NAMAN-VERMA-02 / LIVING IDENTITY</text>',
-         '<text x="56" y="128" class="m" font-size="15" letter-spacing="4" fill="#58a6ff">HELLO, WORLD. I\'M<tspan class="cur">_</tspan></text>']
-    for i, word in enumerate(("NAMAN", "VERMA")):
-        o.append(f'<text x="52" y="{210 + i * 84}" class="s" font-size="86" font-weight="800" letter-spacing="6" '
-                 f'fill="none" stroke="#e6edf3" stroke-width="2" stroke-dasharray="3 3">{word}</text>')
+         '<text x="56" y="128" class="m" font-size="15" letter-spacing="4" fill="#58a6ff">MY RULE OF THUMB<tspan class="cur">_</tspan></text>']
+    for i, word in enumerate(("BUILD IT.", "BREAK IT.")):
+        o.append(f'<text x="52" y="{210 + i * 84}" class="s" font-size="74" font-weight="800" letter-spacing="4" '
+                 f'fill="none" stroke="{('#e6edf3', '#f85149')[i]}" stroke-width="2" stroke-dasharray="3 3">{word}</text>')
     langs = " / ".join(n for n, _, _ in D["top"][:3])
     o.append(f'<text x="56" y="350" class="m" font-size="18" font-weight="700" fill="#e6edf3">{e(langs)}</text>')
     o.append('<text x="56" y="378" class="m" font-size="14" fill="#8b949e">Backend · AI infrastructure · security testing</text>')

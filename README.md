@@ -6,8 +6,6 @@
   <img src="assets/identity.svg" width="100%" alt="ASCII portrait of Naman Verma beside live GitHub numbers: repositories, stars, contributions in the last year and followers. Redrawn daily.">
 </p>
 
-<p align="center"><a href="https://github.com/NAMAN-VERMA-02"><img src="assets/badge.svg" width="360" alt="GitHub @naman-verma-02"></a></p>
-
 <p align="center">
   <a href="https://portfolio-naman-fbbb.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-portfolio.svg"><img src="assets/key-portfolio-light.svg" width="104" alt="Portfolio"></picture></a>
   <a href="https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-resume.svg"><img src="assets/key-resume-light.svg" width="104" alt="Résumé (PDF)"></picture></a>
@@ -15,6 +13,8 @@
   <a href="https://portfolio-naman-fbbb.vercel.app/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-contact.svg"><img src="assets/key-contact-light.svg" width="104" alt="Contact"></picture></a>
   <br><samp>open to internships</samp>
 </p>
+
+<p align="center"><a href="https://github.com/NAMAN-VERMA-02"><img src="assets/badge.svg" width="260" alt="GitHub @naman-verma-02"></a></p>
 
 I build tools that check whether systems hold up when things go wrong: LLM spend caps under concurrency, AI agents after a code change, MCP servers against path traversal and shell injection. Each project says what it has verified and what it hasn't yet.
 
