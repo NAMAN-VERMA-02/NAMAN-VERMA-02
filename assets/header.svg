@@ -25,7 +25,7 @@
     .name{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;font-size:92px;font-weight:800;letter-spacing:9px}
     .cloud{animation:cloud 18s linear infinite}@keyframes cloud{to{transform:translateX(260px)}}
     .dim{opacity:.12;transition:opacity .5s}.fg{opacity:.7;transition:opacity .5s}
-    svg:hover .fg{opacity:1}svg:hover .dim{opacity:.55}
+    svg:hover .fg{opacity:1}
     .pill{fill:#0d1117;fill-opacity:.72;stroke:#30363d;stroke-width:1.2}
     .scroll{animation:scroll 9s linear infinite}@keyframes scroll{to{transform:translateY(-98px)}}
     .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:scaleY(1.06)}}
@@ -90,8 +90,6 @@
     </g>
   </g>
   <!-- dim the room so the room reads as background -->
-  <rect class="dim" width="1200" height="400" rx="16" fill="#05070a"/>
-  <rect width="1200" height="400" rx="16" fill="url(#glow)" opacity=".3"/>
   <rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="none" stroke="#21262d"/>
 
   <g class="fg">
