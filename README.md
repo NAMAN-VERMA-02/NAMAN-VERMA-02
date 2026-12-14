@@ -120,6 +120,8 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
   <img src="assets/contrib-skyline-light.svg" width="100%" alt="My contribution year, drawn one of three ways at random on each visit: a city skyline with one tower per day, an orbit dial with one spoke per day, or a heart monitor with one beat per week. Redrawn daily from the GitHub API.">
 </picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-shooter-dark.svg"><img src="assets/contrib-shooter-light.svg" width="100%" alt="Signal run: a small ship flies under my real contribution grid for the last year and shoots each week that has contributions. Redrawn daily from the GitHub API."></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/achievements.svg"><img src="assets/achievements-light.svg" width="100%" alt="Achievements: Smart India Hackathon KIET round cleared twice; CodeX 3.0, built Abhed and demoed on the main stage; InnTech, selected at department level; JLPT N5; Infosys Springboard certificates in NoSQL and Spring 5; event volunteer."></picture>
 
 ### How I work

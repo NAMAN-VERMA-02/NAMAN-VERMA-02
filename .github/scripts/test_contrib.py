@@ -1,4 +1,4 @@
-"""Render all six cards from a made-up calendar and check streaks, levels and that every SVG parses."""
+"""Render all eight cards from a made-up calendar and check streaks, levels and that every SVG parses."""
 import datetime as dt, os, sys, tempfile, xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory() as out:
     assert (D["current"], D["longest"], D["max"]) == (58, 58, 9), (D["current"], D["longest"], D["max"])
     assert contrib.level(D, 0) == 0 and contrib.level(D, 9) == 4
     files = os.listdir(out)
-    assert len(files) == 6, files
+    assert len(files) == 8, files
     for f in files:
         ET.parse(os.path.join(out, f))
 print("contrib ok")

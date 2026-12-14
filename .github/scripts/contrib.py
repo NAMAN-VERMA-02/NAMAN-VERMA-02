@@ -411,7 +411,45 @@ def vitals(D, theme):
     return svg(W, H, label_of(D, "Contribution vitals"), css, o)
 
 
-DESIGNS = {"skyline": skyline, "orbit": orbit, "vitals": vitals}
+# ---------------------------------------------------------------- 4. shooter: a ship flies under the grid and shoots every lit day
+def shooter(D, theme):
+    dark, B = theme == "dark", BASE[theme]
+    W, H, ox, oy, c, g, T = 1200, 330, 70, 70, 16, 4, 14
+    cols = (["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"] if dark else
+            ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"])
+    shot, ship_y, n = ("#7ee787" if dark else "#1a7f37"), oy + 7 * (c + g) + 50, len(D["weeks"])
+    css = (f".s{{font-family:{SANS}}}.m{{font-family:{MONO}}}"
+           f".ship{{animation:fly {T}s linear infinite}}@keyframes fly{{to{{transform:translateX({(n - 1) * (c + g)}px)}}}}"
+           f".b{{opacity:0;animation:shot {T}s linear infinite}}"
+           "@keyframes shot{0%{opacity:1;transform:translateY(0)}2.5%{opacity:1;transform:translateY(var(--d))}2.6%,100%{opacity:0}}"
+           f".h{{transform-box:fill-box;transform-origin:center;animation:hit {T}s ease-out infinite}}"
+           f"@keyframes hit{{0%,2%{{transform:scale(1);filter:none}}3%{{transform:scale(1.5);filter:brightness(1.8)}}7%,100%{{transform:scale(1)}}}}"
+           ".fl{animation:fl .12s steps(2) infinite}@keyframes fl{to{opacity:.4}}")
+    o = [f'<rect width="{W}" height="{H}" rx="22" fill="{B["bg"]}" stroke="{B["faint"]}"/>',
+         f'<text x="{ox}" y="40" class="m" font-size="13" font-weight="700" letter-spacing="3" fill="{B["mute"]}">SIGNAL RUN · {D["start"]} → {D["end"]}</text>',
+         f'<text x="{W - ox}" y="40" class="m" font-size="13" text-anchor="end" fill="{shot}">SCORE {D["total"]:,} · STREAK {D["current"]}/{D["longest"]}</text>']
+    rnd = random.Random(3)
+    o += [f'<circle cx="{rnd.uniform(20, W - 20):.0f}" cy="{rnd.uniform(50, H - 20):.0f}" r=".8" fill="{B["mute"]}" opacity=".5"/>' for _ in range(40)]
+    for w, week in enumerate(D["weeks"]):
+        x, t = ox + w * (c + g), w / max(n - 1, 1) * T
+        lit = [(wd, cnt) for _, cnt, wd in week if cnt]
+        for _, cnt, wd in week:
+            L = level(D, cnt)
+            cls = f' class="h" style="animation-delay:{t + .3:.2f}s"' if L else ""
+            o.append(f'<rect{cls} x="{x}" y="{oy + wd * (c + g)}" width="{c}" height="{c}" rx="3" fill="{cols[L]}"/>')
+        if lit:  # one bullet per week, aimed at the lowest lit day
+            top = max(wd for wd, _ in lit)
+            d = oy + top * (c + g) + c - (ship_y - 14)
+            o.append(f'<rect class="b" style="--d:{d}px;animation-delay:{t:.2f}s" x="{x + c / 2 - 1.5}" y="{ship_y - 14}" width="3" height="10" rx="1.5" fill="{shot}"/>')
+    sx = ox + c / 2
+    o.append(f'<g class="ship"><g transform="translate({sx} {ship_y})">'
+             f'<path class="fl" d="M-5 14 L0 26 L5 14z" fill="#f78166"/>'
+             f'<path d="M0 -14 L11 14 L0 8 L-11 14z" fill="{"#58a6ff" if dark else "#0969da"}"/>'
+             f'<circle cy="0" r="3.5" fill="{B["bg"]}"/></g></g>')
+    return svg(W, H, label_of(D, "Contribution signal run"), css, o)
+
+
+DESIGNS = {"skyline": skyline, "orbit": orbit, "vitals": vitals, "shooter": shooter}
 
 
 def write_all(D, out="assets"):
