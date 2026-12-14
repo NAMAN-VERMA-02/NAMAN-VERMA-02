@@ -24,8 +24,8 @@
     .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
     .name{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;font-size:92px;font-weight:800;letter-spacing:9px}
     .cloud{animation:cloud 18s linear infinite}@keyframes cloud{to{transform:translateX(260px)}}
-    .dim{opacity:.38;transition:opacity .5s}.fg{opacity:.5;transition:opacity .5s}
-    svg:hover .fg{opacity:1}svg:hover .dim{opacity:.7}
+    .dim{opacity:.12;transition:opacity .5s}.fg{opacity:.7;transition:opacity .5s}
+    svg:hover .fg{opacity:1}svg:hover .dim{opacity:.55}
     .pill{fill:#0d1117;fill-opacity:.72;stroke:#30363d;stroke-width:1.2}
     .scroll{animation:scroll 9s linear infinite}@keyframes scroll{to{transform:translateY(-98px)}}
     .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:scaleY(1.06)}}
@@ -48,9 +48,9 @@
   <clipPath id="room"><rect width="1200" height="400" rx="16"/></clipPath>
   <clipPath id="scr"><rect x="618" y="150" width="244" height="104"/></clipPath>
   <g clip-path="url(#room)" shape-rendering="crispEdges">
-    <rect width="1200" height="330" fill="#1a2030"/>
-    <g fill="#161b29"><rect x="0" width="24" height="330"/><rect x="96" width="24" height="330"/><rect x="192" width="24" height="330"/><rect x="288" width="24" height="330"/><rect x="384" width="24" height="330"/><rect x="480" width="24" height="330"/><rect x="576" width="24" height="330"/><rect x="672" width="24" height="330"/><rect x="768" width="24" height="330"/><rect x="864" width="24" height="330"/><rect x="960" width="24" height="330"/><rect x="1056" width="24" height="330"/><rect x="1152" width="24" height="330"/></g>
-    <rect y="330" width="1200" height="70" fill="#3a2a1f"/>
+    <rect width="1200" height="330" fill="#2a3350"/>
+    <g fill="#242c46"><rect x="0" width="24" height="330"/><rect x="96" width="24" height="330"/><rect x="192" width="24" height="330"/><rect x="288" width="24" height="330"/><rect x="384" width="24" height="330"/><rect x="480" width="24" height="330"/><rect x="576" width="24" height="330"/><rect x="672" width="24" height="330"/><rect x="768" width="24" height="330"/><rect x="864" width="24" height="330"/><rect x="960" width="24" height="330"/><rect x="1056" width="24" height="330"/><rect x="1152" width="24" height="330"/></g>
+    <rect y="330" width="1200" height="70" fill="#5a4030"/>
     <g fill="#2c1f17"><rect y="330" width="1200" height="6"/><rect y="352" width="1200" height="3"/><rect y="376" width="1200" height="3"/><rect x="140" y="336" width="3" height="16"/><rect x="460" y="355" width="3" height="21"/><rect x="780" y="336" width="3" height="16"/><rect x="1020" y="355" width="3" height="21"/></g>
     <!-- window: night sky, moon, stars -->
     <rect x="930" y="76" width="200" height="150" fill="#2b2f3a"/>
@@ -91,7 +91,7 @@
   </g>
   <!-- dim the room so the room reads as background -->
   <rect class="dim" width="1200" height="400" rx="16" fill="#05070a"/>
-  <rect width="1200" height="400" rx="16" fill="url(#glow)" opacity=".7"/>
+  <rect width="1200" height="400" rx="16" fill="url(#glow)" opacity=".3"/>
   <rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="none" stroke="#21262d"/>
 
   <g class="fg">
