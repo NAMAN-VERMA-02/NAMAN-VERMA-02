@@ -75,6 +75,10 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 <!--PRS:START-->
 **Merged by the project's maintainers**
 
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#188](https://github.com/theochem/AtomDB/pull/188) Sum the spin numbers of the atoms in Promolecule.nspin <sub>· merged 2026-12-14</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#189](https://github.com/theochem/AtomDB/pull/189) Leave bare nuclei out of Promolecule ip, mu and eta <sub>· merged 2026-12-14</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#190](https://github.com/theochem/AtomDB/pull/190) Skip species without an energy when building a promolecule by linprog <sub>· merged 2026-12-14</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#191](https://github.com/theochem/AtomDB/pull/191) Refuse charges and mults that do not give one entry per atom <sub>· merged 2026-12-14</sub>
 - **[Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)** [#866](https://github.com/Sagargupta16/awesome-mcp-servers/pull/866) Add mcpfuzz to Security <sub>· merged 2026-12-10</sub>
 - **[Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)** [#867](https://github.com/Sagargupta16/awesome-mcp-servers/pull/867) Add agentreplay to Testing & QA <sub>· merged 2026-12-09</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#183](https://github.com/theochem/AtomDB/pull/183) Fix the total radial density derivatives in the hci dataset script <sub>· merged 2026-12-09</sub>
@@ -86,14 +90,12 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 
 **Waiting for review**
 
-- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#191](https://github.com/theochem/AtomDB/pull/191) Refuse charges and mults that do not give one entry per atom <sub>· opened 2026-12-11</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#193](https://github.com/theochem/AtomDB/pull/193) Add the multiplicities of the lanthanide cations missing from NIST <sub>· opened 2026-12-14</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#192](https://github.com/theochem/AtomDB/pull/192) Pass remotepath to the wildcard load in make_promolecule <sub>· opened 2026-12-14</sub>
 - **[theochem/gbasis](https://github.com/theochem/gbasis)** [#286](https://github.com/theochem/gbasis/pull/286) Parse basis files whose first line is not a comment <sub>· opened 2026-12-11</sub>
 - **[theochem/grid](https://github.com/theochem/grid)** [#372](https://github.com/theochem/grid/pull/372) Raise a clear error when ExpSinh points overflow <sub>· opened 2026-12-11</sub>
 - **[theochem/grid](https://github.com/theochem/grid)** [#371](https://github.com/theochem/grid/pull/371) Compute LogExpSinh points and weights without overflow <sub>· opened 2026-12-11</sub>
 - **[theochem/iodata](https://github.com/theochem/iodata)** [#456](https://github.com/theochem/iodata/pull/456) Load pure H shells written by the Molekel dumper <sub>· opened 2026-12-11</sub>
-- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#190](https://github.com/theochem/AtomDB/pull/190) Skip species without an energy when building a promolecule by linprog <sub>· opened 2026-12-11</sub>
-- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#189](https://github.com/theochem/AtomDB/pull/189) Leave bare nuclei out of Promolecule ip, mu and eta <sub>· opened 2026-12-11</sub>
-- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#188](https://github.com/theochem/AtomDB/pull/188) Sum the spin numbers of the atoms in Promolecule.nspin <sub>· opened 2026-12-11</sub>
 - **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5612](https://github.com/aboutcode-org/scancode-toolkit/pull/5612) Detect copyrights with "YEAR to present" year ranges <sub>· opened 2026-12-10</sub>
 - **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5611](https://github.com/aboutcode-org/scancode-toolkit/pull/5611) Detect "The PNG Reference Library Authors" as a copyright holder <sub>· opened 2026-12-10</sub>
 - **[aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** [#5610](https://github.com/aboutcode-org/scancode-toolkit/pull/5610) Detect holder in "Copyright (c) OASIS Open 2016" #5609 <sub>· opened 2026-12-10</sub>
