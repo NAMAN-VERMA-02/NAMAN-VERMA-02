@@ -23,6 +23,9 @@
     .mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace}
     .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
     .name{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;font-size:92px;font-weight:800;letter-spacing:9px}
+    .cloud{animation:cloud 18s linear infinite}@keyframes cloud{to{transform:translateX(260px)}}
+    .dim{opacity:.38;transition:opacity .5s}.fg{opacity:.5;transition:opacity .5s}
+    svg:hover .fg{opacity:1}svg:hover .dim{opacity:.7}
     .pill{fill:#0d1117;fill-opacity:.72;stroke:#30363d;stroke-width:1.2}
     .scroll{animation:scroll 9s linear infinite}@keyframes scroll{to{transform:translateY(-98px)}}
     .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:scaleY(1.06)}}
@@ -54,6 +57,7 @@
     <rect x="940" y="86" width="180" height="130" fill="#0b1026"/>
     <circle cx="1082" cy="112" r="12" fill="#f4e7b0" shape-rendering="auto"/><circle cx="1088" cy="107" r="11" fill="#0b1026" shape-rendering="auto"/>
     <g fill="#ffffff"><rect class="tw" x="962" y="104" width="3" height="3"/><rect class="tw" style="animation-delay:1s" x="1010" y="130" width="3" height="3"/><rect class="tw" style="animation-delay:2s" x="990" y="176" width="2" height="2"/><rect class="tw" style="animation-delay:.5s" x="1100" y="170" width="3" height="3"/></g>
+    <clipPath id="win"><rect x="940" y="86" width="180" height="130"/></clipPath><g clip-path="url(#win)"><g class="cloud" fill="#6b7390"><rect x="900" y="128" width="44" height="10"/><rect x="910" y="120" width="22" height="8"/></g><g class="cloud" style="animation-delay:-9s;animation-duration:24s" fill="#555c75"><rect x="900" y="180" width="34" height="8"/><rect x="908" y="174" width="16" height="6"/></g></g>
     <rect x="1027" y="86" width="6" height="130" fill="#2b2f3a"/><rect x="940" y="148" width="180" height="6" fill="#2b2f3a"/>
     <rect x="920" y="226" width="220" height="10" fill="#5a3d2b"/>
     <!-- shelf with books -->
@@ -86,10 +90,11 @@
     </g>
   </g>
   <!-- dim the room so the room reads as background -->
-  <rect width="1200" height="400" rx="16" fill="#05070a" opacity=".62"/>
+  <rect class="dim" width="1200" height="400" rx="16" fill="#05070a"/>
   <rect width="1200" height="400" rx="16" fill="url(#glow)" opacity=".7"/>
   <rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="none" stroke="#21262d"/>
 
+  <g class="fg">
   <!-- status pills -->
   <g class="mono">
     <rect class="pill" x="48" y="28" width="200" height="34" rx="17"/>
@@ -107,7 +112,7 @@
   </g>
 
   <!-- name with a slow light sweep -->
-  <text x="48" y="190" class="name" fill="url(#silver)" fill-opacity=".85">NAMAN VERMA</text>
+  <text x="48" y="190" class="name" fill="url(#silver)" >NAMAN VERMA</text>
   <g clip-path="url(#nameclip)"><rect class="sweep" x="0" y="100" width="220" height="110" fill="url(#shine)"/></g>
 
   <text x="52" y="232" class="sans rise" style="animation-delay:.2s" fill="#8b949e" font-size="20" font-weight="600" letter-spacing="4">BACKEND ENGINEERING • AI INFRASTRUCTURE • SECURITY TESTING</text>
@@ -120,5 +125,6 @@
     <g class="rise" style="animation-delay:.8s"><rect class="pill" x="468" y="308" width="216" height="46" rx="10"/><text x="488" y="337" class="tag"><tspan fill="#f85149">◆</tspan>  Security &amp; protocol tests</text></g>
     <g class="rise" style="animation-delay:.9s"><rect class="pill" x="696" y="308" width="200" height="46" rx="10"/><text x="716" y="337" class="tag"><tspan fill="#3fb950">◆</tspan>  Python &amp; FastAPI</text></g>
     <g class="rise" style="animation-delay:1s"><rect class="pill" x="908" y="308" width="244" height="46" rx="10"/><text x="928" y="337" class="tag"><tspan fill="#58a6ff">◆</tspan>  React, TypeScript, Node</text></g>
+  </g>
   </g>
 </svg>
