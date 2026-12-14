@@ -15,6 +15,7 @@ jobs:
           python -B .github/scripts/test_contrib.py
           python .github/scripts/prs.py
           python .github/scripts/contrib.py
+          python .github/scripts/identity.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |

@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <img src="assets/identity.svg" width="100%" alt="ASCII portrait of Naman Verma beside live GitHub numbers: repositories, stars, contributions in the last year and followers. Redrawn daily.">
+</p>
+
+<p align="center"><a href="https://github.com/NAMAN-VERMA-02"><img src="assets/badge.svg" width="360" alt="GitHub @naman-verma-02"></a></p>
+
+<p align="center">
   <a href="https://portfolio-naman-fbbb.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-portfolio.svg"><img src="assets/key-portfolio-light.svg" width="104" alt="Portfolio"></picture></a>
   <a href="https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-resume.svg"><img src="assets/key-resume-light.svg" width="104" alt="Résumé (PDF)"></picture></a>
   <a href="https://www.linkedin.com/in/naman-verma-851545328"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-linkedin.svg"><img src="assets/key-linkedin-light.svg" width="104" alt="LinkedIn"></picture></a>
