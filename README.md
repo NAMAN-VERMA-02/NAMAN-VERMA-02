@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/identity.svg" width="100%" alt="ASCII portrait of Naman Verma beside live GitHub numbers: repositories, stars, contributions in the last year and followers. Redrawn daily.">
+  <img src="assets/identity.svg" width="100%" alt="Build it, break it: a terminal replays results from my tools (capproof BREACHED vs HELD, mcpfuzz, agentreplay, tokentax) beside live GitHub numbers. Redrawn daily.">
 </p>
 
 <p align="center">

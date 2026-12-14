@@ -1,128 +1,110 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Naman Verma: backend engineering, AI infrastructure, security testing">
+  <title>Naman Verma: backend engineering, AI infrastructure, security testing</title>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
-    </pattern>
-    <radialGradient id="glow" cx="22%" cy="38%" r="65%">
-      <stop offset="0" stop-color="#1f2a3a" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#05070a" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="silver" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.55" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#ffffff"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" x2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="nameclip"><text x="48" y="190" class="name">NAMAN VERMA</text></clipPath>
+    <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="wallfade" x1="0" x2="1"><stop offset="0" stop-color="#1d2438"/><stop offset=".55" stop-color="#232b44"/><stop offset="1" stop-color="#2a3350"/></linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#ffd27a" stop-opacity=".28"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#0b0f1a" stop-opacity=".45"/><stop offset=".5" stop-color="#0b0f1a" stop-opacity=".3"/><stop offset="1" stop-color="#0b0f1a" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="1200" height="400" rx="16"/></clipPath>
+    <clipPath id="scr"><rect x="766" y="186" width="176" height="86"/></clipPath>
+    <clipPath id="win"><rect x="986" y="70" width="160" height="116"/></clipPath>
+    <clipPath id="nameclip"><text x="48" y="168" class="name">NAMAN VERMA</text></clipPath>
   </defs>
   <style>
     .mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace}
     .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
-    .name{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;font-size:92px;font-weight:800;letter-spacing:9px}
-    .cloud{animation:cloud 18s linear infinite}@keyframes cloud{to{transform:translateX(260px)}}
-    .dim{opacity:.12;transition:opacity .5s}.fg{opacity:.7;transition:opacity .5s}
-    svg:hover .fg{opacity:1}
-    .pill{fill:#0d1117;fill-opacity:.72;stroke:#30363d;stroke-width:1.2}
+    .name{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;font-size:76px;font-weight:800;letter-spacing:6px}
+    .pill{fill:#0d1117;fill-opacity:.8;stroke:#3a4560;stroke-width:1.2}
+    .k{fill:#8b949e;font-size:12px;letter-spacing:1px}.v{fill:#e6edf3;font-size:12px;font-weight:700;letter-spacing:1px}
+    .tag{fill:#e6edf3;font-size:13px;font-weight:600}
+    .dot{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+    .cur{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+    .sweep{animation:sweep 6s ease-in-out infinite}@keyframes sweep{0%{transform:translateX(-300px)}55%,100%{transform:translateX(900px)}}
+    .rise{opacity:0;animation:rise .8s ease-out forwards}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
     .scroll{animation:scroll 9s linear infinite}@keyframes scroll{to{transform:translateY(-98px)}}
-    .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:scaleY(1.06)}}
-    .z{opacity:0;animation:z 2.6s ease-out infinite}@keyframes z{0%{opacity:0;transform:translate(0,0)}30%{opacity:.8}100%{opacity:0;transform:translate(10px,-22px)}}
+    .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:scaleY(1.07)}}
+    .z{opacity:0;animation:z 2.6s ease-out infinite}@keyframes z{0%{opacity:0;transform:translate(0,0)}30%{opacity:.9}100%{opacity:0;transform:translate(10px,-24px)}}
     .tw{animation:tw 2.2s steps(2) infinite}@keyframes tw{50%{opacity:.2}}
-    .k{fill:#8b949e;font-size:14px;letter-spacing:1px}
-    .v{fill:#e6edf3;font-size:14px;font-weight:700;letter-spacing:1px}
-    .tag{fill:#e6edf3;font-size:15px;font-weight:600}
-    .dot{animation:pulse 1.8s ease-in-out infinite}
-    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-    .cur{animation:blink 1s steps(1) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .sweep{animation:sweep 6s ease-in-out infinite}
-    @keyframes sweep{0%{transform:translateX(-300px)}55%,100%{transform:translateX(1000px)}}
-    .rise{opacity:0;animation:rise .7s ease-out forwards}
-    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .cloud{animation:cloud 18s linear infinite}@keyframes cloud{from{transform:translateX(-60px)}to{transform:translateX(220px)}}
+    .glow{animation:glow 4s ease-in-out infinite alternate}@keyframes glow{from{opacity:.6}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1}}
   </style>
 
-  <!-- background: a night-time pixel room, dimmed so the text stays on top -->
-  <clipPath id="room"><rect width="1200" height="400" rx="16"/></clipPath>
-  <clipPath id="scr"><rect x="618" y="150" width="244" height="104"/></clipPath>
-  <g clip-path="url(#room)" shape-rendering="crispEdges">
-    <rect width="1200" height="330" fill="#2a3350"/>
-    <g fill="#242c46"><rect x="0" width="24" height="330"/><rect x="96" width="24" height="330"/><rect x="192" width="24" height="330"/><rect x="288" width="24" height="330"/><rect x="384" width="24" height="330"/><rect x="480" width="24" height="330"/><rect x="576" width="24" height="330"/><rect x="672" width="24" height="330"/><rect x="768" width="24" height="330"/><rect x="864" width="24" height="330"/><rect x="960" width="24" height="330"/><rect x="1056" width="24" height="330"/><rect x="1152" width="24" height="330"/></g>
-    <rect y="330" width="1200" height="70" fill="#5a4030"/>
-    <g fill="#2c1f17"><rect y="330" width="1200" height="6"/><rect y="352" width="1200" height="3"/><rect y="376" width="1200" height="3"/><rect x="140" y="336" width="3" height="16"/><rect x="460" y="355" width="3" height="21"/><rect x="780" y="336" width="3" height="16"/><rect x="1020" y="355" width="3" height="21"/></g>
-    <!-- window: night sky, moon, stars -->
-    <rect x="930" y="76" width="200" height="150" fill="#2b2f3a"/>
-    <rect x="940" y="86" width="180" height="130" fill="#0b1026"/>
-    <circle cx="1082" cy="112" r="12" fill="#f4e7b0" shape-rendering="auto"/><circle cx="1088" cy="107" r="11" fill="#0b1026" shape-rendering="auto"/>
-    <g fill="#ffffff"><rect class="tw" x="962" y="104" width="3" height="3"/><rect class="tw" style="animation-delay:1s" x="1010" y="130" width="3" height="3"/><rect class="tw" style="animation-delay:2s" x="990" y="176" width="2" height="2"/><rect class="tw" style="animation-delay:.5s" x="1100" y="170" width="3" height="3"/></g>
-    <clipPath id="win"><rect x="940" y="86" width="180" height="130"/></clipPath><g clip-path="url(#win)"><g class="cloud" fill="#6b7390"><rect x="900" y="128" width="44" height="10"/><rect x="910" y="120" width="22" height="8"/></g><g class="cloud" style="animation-delay:-9s;animation-duration:24s" fill="#555c75"><rect x="900" y="180" width="34" height="8"/><rect x="908" y="174" width="16" height="6"/></g></g>
-    <rect x="1027" y="86" width="6" height="130" fill="#2b2f3a"/><rect x="940" y="148" width="180" height="6" fill="#2b2f3a"/>
-    <rect x="920" y="226" width="220" height="10" fill="#5a3d2b"/>
-    <!-- shelf with books -->
-    <rect x="60" y="120" width="150" height="8" fill="#5a3d2b"/>
-    <rect x="72" y="88" width="16" height="32" fill="#2f6fbf"/><rect x="90" y="96" width="14" height="24" fill="#3a7d5a"/><rect x="106" y="92" width="12" height="28" fill="#c9a227"/><rect x="120" y="98" width="12" height="22" fill="#8957e5"/>
-    <!-- desk, monitor with scrolling log, lamp, mug -->
-    <rect x="560" y="270" width="380" height="14" fill="#6b4a33"/><rect x="580" y="284" width="12" height="46" fill="#4a3324"/><rect x="908" y="284" width="12" height="46" fill="#4a3324"/>
-    <rect x="606" y="138" width="268" height="128" fill="#3a3f4b"/><rect x="618" y="150" width="244" height="104" fill="#0d1a14"/>
-    <rect x="726" y="266" width="28" height="4" fill="#3a3f4b"/>
-    <g clip-path="url(#scr)" class="mono" font-size="9" fill="#5fd38d" shape-rendering="auto">
+  <g clip-path="url(#card)">
+    <!-- wall and floor -->
+    <rect width="1200" height="340" fill="url(#wallfade)"/>
+    <g fill="#000" opacity=".12"><rect x="660" width="20" height="340"/><rect x="740" width="20" height="340"/><rect x="820" width="20" height="340"/><rect x="900" width="20" height="340"/><rect x="980" width="20" height="340"/><rect x="1060" width="20" height="340"/><rect x="1140" width="20" height="340"/></g>
+    <rect y="340" width="1200" height="60" fill="#5a4030"/>
+    <g fill="#3e2c21" shape-rendering="crispEdges"><rect y="340" width="1200" height="5"/><rect y="362" width="1200" height="3"/><rect y="384" width="1200" height="3"/><rect x="240" y="345" width="3" height="17"/><rect x="620" y="365" width="3" height="19"/><rect x="900" y="345" width="3" height="17"/></g>
+
+    <!-- the room lives on the right; the left stays clear for text -->
+    <g shape-rendering="crispEdges">
+      <!-- window -->
+      <rect x="976" y="60" width="180" height="136" fill="#3a4258"/>
+      <rect x="986" y="70" width="160" height="116" fill="#0b1026"/>
+      <g fill="#fff"><rect class="tw" x="1004" y="90" width="3" height="3"/><rect class="tw" style="animation-delay:1s" x="1046" y="122" width="3" height="3"/><rect class="tw" style="animation-delay:1.7s" x="1012" y="160" width="2" height="2"/><rect class="tw" style="animation-delay:.5s" x="1124" y="150" width="3" height="3"/></g>
+      <circle cx="1112" cy="98" r="12" fill="#f4e7b0" shape-rendering="auto"/><circle cx="1118" cy="93" r="11" fill="#0b1026" shape-rendering="auto"/>
+      <g clip-path="url(#win)"><g class="cloud" fill="#6b7390"><rect x="990" y="112" width="40" height="9"/><rect x="999" y="105" width="20" height="7"/></g><g class="cloud" style="animation-delay:-9s;animation-duration:26s" fill="#555c75"><rect x="990" y="166" width="30" height="7"/><rect x="997" y="161" width="14" height="5"/></g></g>
+      <rect x="1063" y="70" width="6" height="116" fill="#3a4258"/><rect x="986" y="125" width="160" height="6" fill="#3a4258"/>
+      <rect x="966" y="196" width="200" height="9" fill="#6b4a33"/>
+      <!-- shelf -->
+      <rect x="770" y="112" width="140" height="7" fill="#6b4a33"/>
+      <rect x="782" y="82" width="15" height="30" fill="#2f6fbf"/><rect x="799" y="90" width="13" height="22" fill="#3a7d5a"/><rect x="814" y="86" width="11" height="26" fill="#c9a227"/><rect x="827" y="92" width="11" height="20" fill="#8957e5"/><rect x="866" y="96" width="22" height="16" fill="#d8d2c4"/>
+      <!-- lamp light, desk, monitor -->
+      <path d="M722 236h46l60 104h-166z" fill="url(#lamp)" class="glow"/>
+      <rect x="742" y="236" width="5" height="54" fill="#4a4f5c"/><path d="M724 222h42l-10 16h-22z" fill="#e8c15a"/>
+      <rect x="704" y="290" width="300" height="12" fill="#6b4a33"/><rect x="720" y="302" width="10" height="38" fill="#4a3324"/><rect x="978" y="302" width="10" height="38" fill="#4a3324"/>
+      <rect x="756" y="176" width="196" height="106" fill="#3a3f4b"/><rect x="766" y="186" width="176" height="86" fill="#0d1a14"/>
+      <rect x="844" y="282" width="20" height="8" fill="#3a3f4b"/>
+      <rect x="964" y="274" width="14" height="16" fill="#d8d2c4"/><rect x="978" y="278" width="4" height="7" fill="#d8d2c4"/>
+    </g>
+    <g clip-path="url(#scr)" class="mono" font-size="8" fill="#5fd38d">
       <g class="scroll">
-        <text x="626" y="166">$ git log --oneline</text><text x="626" y="180">mcpfuzz: isolate meta probes</text><text x="626" y="194">mcpfuzz: summarise real-server results</text><text x="626" y="208">agentreplay: record/replay proxy</text><text x="626" y="222">capproof: budget breach stops the run</text><text x="626" y="236">docling: merged #5462</text><text x="626" y="250">tokentax: token-tax study</text>
-        <text x="626" y="264">$ git log --oneline</text><text x="626" y="278">mcpfuzz: isolate meta probes</text><text x="626" y="292">mcpfuzz: summarise real-server results</text><text x="626" y="306">agentreplay: record/replay proxy</text><text x="626" y="320">capproof: budget breach stops the run</text><text x="626" y="334">docling: merged #5462</text><text x="626" y="348">tokentax: token-tax study</text>
+        <text x="772" y="199">$ git log --oneline</text><text x="772" y="213">mcpfuzz: isolate meta probes</text><text x="772" y="227">agentreplay: record/replay</text><text x="772" y="241">capproof: breach stops run</text><text x="772" y="255">docling: merged #5462</text><text x="772" y="269">tokentax: token-tax study</text><text x="772" y="283">atomdb: merged #182</text>
+        <text x="772" y="297">$ git log --oneline</text><text x="772" y="311">mcpfuzz: isolate meta probes</text><text x="772" y="325">agentreplay: record/replay</text><text x="772" y="339">capproof: breach stops run</text><text x="772" y="353">docling: merged #5462</text><text x="772" y="367">tokentax: token-tax study</text><text x="772" y="381">atomdb: merged #182</text>
       </g>
     </g>
-    <rect x="890" y="200" width="6" height="70" fill="#4a4f5c"/><path d="M868 186h50l-12 20h-26z" fill="#e8c15a"/><path d="M874 206h38l40 64h-118z" fill="#e8c15a" opacity=".07"/>
-    <rect x="830" y="252" width="16" height="18" fill="#d8d2c4"/><rect x="846" y="256" width="5" height="8" fill="#d8d2c4"/>
-    <!-- plant -->
-    <rect x="456" y="296" width="34" height="34" fill="#9a5a3a"/><rect x="471" y="250" width="4" height="46" fill="#2f8f4e"/><rect x="452" y="262" width="20" height="8" fill="#2f8f4e"/><rect x="475" y="248" width="20" height="8" fill="#2f8f4e"/><rect x="475" y="276" width="16" height="7" fill="#2f8f4e"/>
-    <!-- sleeping cat, below the tag pills -->
-    <g transform="translate(0 24)">
-    <g class="cat">
-      <rect x="1030" y="350" width="70" height="20" fill="#e0a05a"/><rect x="1082" y="340" width="26" height="22" fill="#e0a05a"/>
-      <rect x="1084" y="334" width="6" height="6" fill="#e0a05a"/><rect x="1100" y="334" width="6" height="6" fill="#e0a05a"/>
-      <rect x="1040" y="356" width="40" height="3" fill="#c4813f"/><rect x="1004" y="362" width="30" height="6" fill="#c4813f"/>
-      <rect x="1088" y="350" width="6" height="2" fill="#5a3d2b"/><rect x="1098" y="350" width="6" height="2" fill="#5a3d2b"/>
+    <!-- plant and cat on the floor -->
+    <g shape-rendering="crispEdges">
+      <rect x="1020" y="306" width="32" height="34" fill="#9a5a3a"/><rect x="1034" y="262" width="4" height="44" fill="#2f8f4e"/><rect x="1016" y="274" width="20" height="8" fill="#2f8f4e"/><rect x="1038" y="260" width="20" height="8" fill="#2f8f4e"/><rect x="1038" y="288" width="16" height="7" fill="#2f8f4e"/>
+      <g class="cat">
+        <rect x="1078" y="364" width="66" height="18" fill="#e0a05a"/><rect x="1128" y="354" width="24" height="20" fill="#e0a05a"/>
+        <rect x="1130" y="348" width="6" height="6" fill="#e0a05a"/><rect x="1145" y="348" width="6" height="6" fill="#e0a05a"/>
+        <rect x="1088" y="369" width="36" height="3" fill="#c4813f"/><rect x="1054" y="374" width="28" height="6" fill="#c4813f"/>
+        <rect x="1134" y="363" width="5" height="2" fill="#5a3d2b"/><rect x="1144" y="363" width="5" height="2" fill="#5a3d2b"/>
+      </g>
     </g>
-    <text class="mono z" x="1112" y="326" font-size="16" font-weight="700" fill="#8b949e">z</text>
-    <text class="mono z" style="animation-delay:1.3s" x="1122" y="316" font-size="12" font-weight="700" fill="#8b949e">z</text>
-    </g>
-  </g>
-  <!-- dim the room so the room reads as background -->
-  <rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="none" stroke="#21262d"/>
+    <text class="mono z" x="1156" y="342" font-size="15" font-weight="700" fill="#c9d1d9">z</text>
+    <text class="mono z" style="animation-delay:1.3s" x="1166" y="330" font-size="11" font-weight="700" fill="#c9d1d9">z</text>
 
-  <g class="fg">
+    <!-- soft shade behind the text column only -->
+    <rect width="900" height="400" fill="url(#shade)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="399" rx="16" fill="none" stroke="#2a3350"/>
+
   <!-- status pills -->
   <g class="mono">
-    <rect class="pill" x="48" y="28" width="200" height="34" rx="17"/>
-    <circle class="dot" cx="70" cy="45" r="5" fill="#3fb950"/>
-    <text x="84" y="50"><tspan class="k">STATUS: </tspan><tspan class="v">BUILDING</tspan></text>
-
-    <rect class="pill" x="262" y="28" width="275" height="34" rx="17"/>
-    <text x="282" y="50"><tspan class="k">FOCUS: </tspan><tspan class="v">BACKEND · AI INFRA</tspan></text>
-
-    <rect class="pill" x="551" y="28" width="303" height="34" rx="17"/>
-    <text x="571" y="50"><tspan class="k">OSS: </tspan><tspan class="v">MERGED INTO IBM DOCLING</tspan></text>
-
-    <rect class="pill" x="970" y="28" width="182" height="34" rx="17"/>
-    <text x="990" y="50" class="v"><tspan fill="#3fb950">&gt;</tspan> naman.init()<tspan class="cur">_</tspan></text>
+    <rect class="pill" x="48" y="28" width="180" height="30" rx="15"/>
+    <circle class="dot" cx="68" cy="43" r="4.5" fill="#3fb950"/>
+    <text x="80" y="47"><tspan class="k">STATUS: </tspan><tspan class="v">BUILDING</tspan></text>
+    <rect class="pill" x="238" y="28" width="236" height="30" rx="15"/>
+    <text x="256" y="47"><tspan class="k">FOCUS: </tspan><tspan class="v">BACKEND · AI INFRA</tspan></text>
+    <rect class="pill" x="484" y="28" width="262" height="30" rx="15"/>
+    <text x="502" y="47"><tspan class="k">OSS: </tspan><tspan class="v">MERGED INTO IBM DOCLING</tspan></text>
   </g>
 
   <!-- name with a slow light sweep -->
-  <text x="48" y="190" class="name" fill="url(#silver)" >NAMAN VERMA</text>
-  <g clip-path="url(#nameclip)"><rect class="sweep" x="0" y="100" width="220" height="110" fill="url(#shine)"/></g>
+  <text x="48" y="168" class="name" fill="#ffffff">NAMAN VERMA</text>
+  <g clip-path="url(#nameclip)"><rect class="sweep" x="0" y="90" width="200" height="90" fill="url(#shine)"/></g>
+  <text x="50" y="204" class="mono rise" style="animation-delay:.2s" fill="#9fb0cc" font-size="14" font-weight="700" letter-spacing="3">BACKEND · AI INFRASTRUCTURE · SECURITY TESTING</text>
+  <text x="50" y="234" class="sans rise" style="animation-delay:.4s" fill="#c9d1d9" font-size="16">I build systems, then test whether they hold up when things fail.<tspan class="cur" fill="#3fb950"> ▍</tspan></text>
 
-  <text x="52" y="232" class="sans rise" style="animation-delay:.2s" fill="#8b949e" font-size="20" font-weight="600" letter-spacing="4">BACKEND ENGINEERING • AI INFRASTRUCTURE • SECURITY TESTING</text>
-  <text x="52" y="266" class="sans rise" style="animation-delay:.4s" fill="#6e7681" font-size="17">I build systems, then test whether they hold up when things fail.</text>
-
-  <!-- tag pills -->
+  <!-- tag pills, two rows inside the text column -->
   <g class="sans">
-    <g class="rise" style="animation-delay:.6s"><rect class="pill" x="48" y="308" width="196" height="46" rx="10"/><text x="68" y="337" class="tag"><tspan fill="#00ADD8">◆</tspan>  Go &amp; fault injection</text></g>
-    <g class="rise" style="animation-delay:.7s"><rect class="pill" x="256" y="308" width="200" height="46" rx="10"/><text x="276" y="337" class="tag"><tspan fill="#8957e5">◆</tspan>  LLM gateways &amp; MCP</text></g>
-    <g class="rise" style="animation-delay:.8s"><rect class="pill" x="468" y="308" width="216" height="46" rx="10"/><text x="488" y="337" class="tag"><tspan fill="#f85149">◆</tspan>  Security &amp; protocol tests</text></g>
-    <g class="rise" style="animation-delay:.9s"><rect class="pill" x="696" y="308" width="200" height="46" rx="10"/><text x="716" y="337" class="tag"><tspan fill="#3fb950">◆</tspan>  Python &amp; FastAPI</text></g>
-    <g class="rise" style="animation-delay:1s"><rect class="pill" x="908" y="308" width="244" height="46" rx="10"/><text x="928" y="337" class="tag"><tspan fill="#58a6ff">◆</tspan>  React, TypeScript, Node</text></g>
-  </g>
+    <g class="rise" style="animation-delay:.6s"><rect class="pill" x="48" y="262" width="184" height="34" rx="9"/><text x="64" y="284" class="tag"><tspan fill="#00ADD8">◆</tspan>  Go &amp; fault injection</text></g>
+    <g class="rise" style="animation-delay:.7s"><rect class="pill" x="242" y="262" width="190" height="34" rx="9"/><text x="258" y="284" class="tag"><tspan fill="#bc8cff">◆</tspan>  LLM gateways &amp; MCP</text></g>
+    <g class="rise" style="animation-delay:.8s"><rect class="pill" x="442" y="262" width="214" height="34" rx="9"/><text x="458" y="284" class="tag"><tspan fill="#f85149">◆</tspan>  Security &amp; protocol tests</text></g>
+    <g class="rise" style="animation-delay:.9s"><rect class="pill" x="48" y="306" width="172" height="34" rx="9"/><text x="64" y="328" class="tag"><tspan fill="#3fb950">◆</tspan>  Python &amp; FastAPI</text></g>
+    <g class="rise" style="animation-delay:1s"><rect class="pill" x="230" y="306" width="214" height="34" rx="9"/><text x="246" y="328" class="tag"><tspan fill="#58a6ff">◆</tspan>  React, TypeScript, Node</text></g>
   </g>
 </svg>
