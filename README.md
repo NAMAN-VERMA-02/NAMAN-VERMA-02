@@ -107,6 +107,8 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 
 </details>
 
+Bug report: my proxy-level reproduction of a session-budget bypass in [BerriAI/litellm #34732](https://github.com/BerriAI/litellm/issues/34732#issuecomment-7824202386) (30 parallel calls went 3x over a session cap) was credited by a maintainer, who then confirmed the bug on main.
+
 ### More work
 
 <p align="center">
