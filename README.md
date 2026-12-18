@@ -75,6 +75,8 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 <!--PRS:START-->
 **Merged by the project's maintainers**
 
+- **[theochem/PyCI](https://github.com/theochem/PyCI)** [#116](https://github.com/theochem/PyCI/pull/116) Fix the FullCI to GenCI wavefunction conversion <sub>· merged 2026-12-17</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#196](https://github.com/theochem/AtomDB/pull/196) Reject non-integer element numbers in the periodic helpers <sub>· merged 2026-12-17</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#192](https://github.com/theochem/AtomDB/pull/192) Pass remotepath to the wildcard load in make_promolecule <sub>· merged 2026-12-14</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#188](https://github.com/theochem/AtomDB/pull/188) Sum the spin numbers of the atoms in Promolecule.nspin <sub>· merged 2026-12-14</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#189](https://github.com/theochem/AtomDB/pull/189) Leave bare nuclei out of Promolecule ip, mu and eta <sub>· merged 2026-12-14</sub>
@@ -91,6 +93,10 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 
 **Waiting for review**
 
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#202](https://github.com/theochem/AtomDB/pull/202) Store MO densities as the orbital densities of the gaussian dataset <sub>· opened 2026-12-18</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#200](https://github.com/theochem/AtomDB/pull/200) Keep the sign of the magnetization density when log=True <sub>· opened 2026-12-18</sub>
+- **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#198](https://github.com/theochem/AtomDB/pull/198) Look up default multiplicities per atom in make_promolecule <sub>· opened 2026-12-18</sub>
+- **[theochem/gbasis](https://github.com/theochem/gbasis)** [#294](https://github.com/theochem/gbasis/pull/294) Check the density matrix against transform in electrostatic_potential <sub>· opened 2026-12-17</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#193](https://github.com/theochem/AtomDB/pull/193) Add the multiplicities of the lanthanide cations missing from NIST <sub>· opened 2026-12-14</sub>
 - **[theochem/gbasis](https://github.com/theochem/gbasis)** [#286](https://github.com/theochem/gbasis/pull/286) Parse basis files whose first line is not a comment <sub>· opened 2026-12-11</sub>
 - **[theochem/grid](https://github.com/theochem/grid)** [#372](https://github.com/theochem/grid/pull/372) Raise a clear error when ExpSinh points overflow <sub>· opened 2026-12-11</sub>
