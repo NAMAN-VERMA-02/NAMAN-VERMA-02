@@ -93,6 +93,9 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 
 **Waiting for review**
 
+- **[theochem/ModelHamiltonian](https://github.com/theochem/ModelHamiltonian)** [#208](https://github.com/theochem/ModelHamiltonian/pull/208) Give both atoms of a bond their default on-site parameter <sub>· opened 2026-12-18</sub>
+- **[theochem/PyCI](https://github.com/theochem/PyCI)** [#120](https://github.com/theochem/PyCI/pull/120) Pass qmax to the odometer functions in add_cost <sub>· opened 2026-12-18</sub>
+- **[theochem/PyCI](https://github.com/theochem/PyCI)** [#119](https://github.com/theochem/PyCI/pull/119) Use the real maximum seniority in add_seniorities <sub>· opened 2026-12-18</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#202](https://github.com/theochem/AtomDB/pull/202) Store MO densities as the orbital densities of the gaussian dataset <sub>· opened 2026-12-18</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#200](https://github.com/theochem/AtomDB/pull/200) Keep the sign of the magnetization density when log=True <sub>· opened 2026-12-18</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#198](https://github.com/theochem/AtomDB/pull/198) Look up default multiplicities per atom in make_promolecule <sub>· opened 2026-12-18</sub>
