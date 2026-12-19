@@ -1,3 +1,19 @@
+# Naman Verma
+**Backend & AI infrastructure | B.Tech CS, KIET '28 | Open to internships**
+
+I build and test tools for AI-assisted development, with a focus on reliability and failure cases.
+
+## Selected work
+
+- [WireCheck](https://github.com/NAMAN-VERMA-02/wirecheck) — Python static checks for repository contracts after code changes.
+- [Capproof](https://github.com/NAMAN-VERMA-02/capproof) — exercises LLM spend caps against a fake provider.
+- [AgentReplay](https://github.com/NAMAN-VERMA-02/agentreplay) — offline replay of LLM and MCP traffic.
+- [TokenTax](https://github.com/NAMAN-VERMA-02/tokentax) — compares tokenization across Indian languages.
+
+Open-source fixes merged in [Docling](https://github.com/docling-project/docling/pull/5462) and [AtomDB](https://github.com/theochem/AtomDB/pull/196).
+
+[Portfolio](https://portfolio-naman-fbbb.vercel.app) | [Résumé](https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/naman-verma-851545328)
+
 <p align="center">
   <img src="assets/header.svg" alt="Naman Verma: backend engineering, AI infrastructure, security testing" width="100%">
 </p>
