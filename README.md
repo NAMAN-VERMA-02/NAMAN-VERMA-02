@@ -91,6 +91,7 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 <!--PRS:START-->
 **Merged by the project's maintainers**
 
+- **[anmolsah/firstissue.dev](https://github.com/anmolsah/firstissue.dev)** [#58](https://github.com/anmolsah/firstissue.dev/pull/58) Add WireCheck to community projects <sub>· merged 2026-12-20</sub>
 - **[theochem/PyCI](https://github.com/theochem/PyCI)** [#116](https://github.com/theochem/PyCI/pull/116) Fix the FullCI to GenCI wavefunction conversion <sub>· merged 2026-12-17</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#196](https://github.com/theochem/AtomDB/pull/196) Reject non-integer element numbers in the periodic helpers <sub>· merged 2026-12-17</sub>
 - **[theochem/AtomDB](https://github.com/theochem/AtomDB)** [#192](https://github.com/theochem/AtomDB/pull/192) Pass remotepath to the wildcard load in make_promolecule <sub>· merged 2026-12-14</sub>
@@ -109,6 +110,7 @@ How many more tokens does an Indian language cost than English? 15 languages, 10
 
 **Waiting for review**
 
+- **[up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net)** [#6738](https://github.com/up-for-grabs/up-for-grabs.net/pull/6738) List WireCheck <sub>· opened 2026-12-19</sub>
 - **[theochem/ModelHamiltonian](https://github.com/theochem/ModelHamiltonian)** [#208](https://github.com/theochem/ModelHamiltonian/pull/208) Give both atoms of a bond their default on-site parameter <sub>· opened 2026-12-18</sub>
 - **[theochem/PyCI](https://github.com/theochem/PyCI)** [#120](https://github.com/theochem/PyCI/pull/120) Pass qmax to the odometer functions in add_cost <sub>· opened 2026-12-18</sub>
 - **[theochem/PyCI](https://github.com/theochem/PyCI)** [#119](https://github.com/theochem/PyCI/pull/119) Use the real maximum seniority in add_seniorities <sub>· opened 2026-12-18</sub>
