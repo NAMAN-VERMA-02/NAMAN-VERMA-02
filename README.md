@@ -1,17 +1,11 @@
 <a href="https://portfolio-naman-fbbb.vercel.app"><img src="assets/house-day.webp" width="100%" alt="A small 3D house with NAMAN VERMA on the roof. In each of its four rooms the same robot is put to the test: a coin jar fills past its limit (capproof), a boxing glove punches a server (mcpfuzz), a ghost copy repeats a run and slips (agentreplay), and a wrong line of code lights up (wirecheck)."></a>
 
-**I build tools that check whether AI agents hold up when things go wrong.** Four rooms, four ways an agent can let you down.
+**Four rooms, four ways an AI agent can let you down:**
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/NAMAN-VERMA-02/capproof"><img src="assets/room-capproof.webp" width="100%" alt="capproof: coins keep falling into a jar after it passes its red limit line, and the robot throws up its arms"></a><br><b>It spends more than you allowed.</b><br><a href="https://github.com/NAMAN-VERMA-02/capproof">capproof</a> breaks LLM gateways on purpose and keeps its own bill. In its test, LiteLLM 1.115.0 let $0.0135 through a $0.0045 session cap.</td>
-<td width="50%" valign="top"><a href="https://github.com/NAMAN-VERMA-02/mcpfuzz"><img src="assets/room-mcpfuzz.webp" width="100%" alt="mcpfuzz: a boxing glove on a spring punches a server rack while the robot holds its head"></a><br><b>Its tools get turned against it.</b><br><a href="https://github.com/NAMAN-VERMA-02/mcpfuzz">mcpfuzz</a> attacks MCP servers inside a container. A hole counts only with proof: the secret it planted comes back, or its command ran.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/NAMAN-VERMA-02/agentreplay"><img src="assets/room-agentreplay.webp" width="100%" alt="agentreplay: a robot and its see-through copy repeat the same moves in front of a tape recorder until the copy slips"></a><br><b>It quietly starts behaving differently.</b><br><a href="https://github.com/NAMAN-VERMA-02/agentreplay">agentreplay</a> records a run once, replays it offline, and fails CI when the tools or arguments change. Tested with the real Claude Code CLI.</td>
-<td width="50%" valign="top"><a href="https://github.com/NAMAN-VERMA-02/wirecheck"><img src="assets/room-wirecheck.webp" width="100%" alt="wirecheck: the robot types code on a big screen until one line turns red and is marked wrong"></a><br><b>It says "done" when it is not.</b><br><a href="https://github.com/NAMAN-VERMA-02/wirecheck">wirecheck</a> compares the change with the whole repo: made-up methods, broken callers, tests that never ran. It flagged 14 of 448 agent pull requests.</td>
-</tr>
-</table>
+- **It spends more than you allowed.** [capproof](https://github.com/NAMAN-VERMA-02/capproof) breaks LLM gateways on purpose and keeps its own bill. In its test, LiteLLM 1.115.0 let $0.0135 through a $0.0045 session cap.
+- **Its tools get turned against it.** [mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz) attacks MCP servers inside a container. A hole counts only with proof: the secret it planted comes back, or its command ran.
+- **It quietly starts behaving differently.** [agentreplay](https://github.com/NAMAN-VERMA-02/agentreplay) records a run once, replays it offline, and fails CI when the tools or arguments change. Tested with the real Claude Code CLI.
+- **It says "done" when it is not.** [wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck) compares the change with the whole repo: made-up methods, broken callers, tests that never ran. It flagged 14 of 448 agent pull requests.
 
 Try two of them now. No API key:
 
