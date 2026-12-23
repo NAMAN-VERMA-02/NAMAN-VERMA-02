@@ -14,6 +14,8 @@ pip install wirecheck && wirecheck demo
 go run github.com/NAMAN-VERMA-02/capproof/cmd/capproof@latest demo
 ```
 
+Want to help? There are [small issues for a first pull request](https://github.com/search?q=user%3ANAMAN-VERMA-02+is%3Aopen+label%3A%22good+first+issue%22&type=issues), each with the file to change and how to test it.
+
 ### Checked by other people
 
 <table>
