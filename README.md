@@ -13,6 +13,10 @@
 </tr>
 </table>
 
+**Stack:** Go, Python, TypeScript, JavaScript, React, Node.js, MongoDB, PostgreSQL, Docker, GitHub Actions.
+
+**Also built:** [TableTap](https://github.com/NAMAN-VERMA-02/tabletap), QR ordering with a live kitchen screen ([demo](https://tabletap-blush-phi.vercel.app)), and [tokentax](https://naman-verma-02.github.io/tokentax/), which measures how many more tokens Indian languages cost than English.
+
 **10 bug fixes merged upstream:** 8 in [AtomDB](https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged), 1 in [PyCI](https://github.com/theochem/PyCI/pull/116), 1 in IBM's [docling](https://github.com/docling-project/docling/pull/5462).
 
 Third-year CS at KIET, Ghaziabad. Looking for a backend or AI infrastructure internship.
