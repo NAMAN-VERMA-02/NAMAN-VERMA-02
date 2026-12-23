@@ -22,11 +22,11 @@ go run github.com/NAMAN-VERMA-02/capproof/cmd/capproof@latest demo
 
 ### Checked by other people
 
-| | |
-|---|---|
-| **LiteLLM** | A collaborator ran capproof on their code and confirmed two budget bugs, [50124](https://github.com/BerriAI/litellm/issues/50124#issuecomment-7848021789) and [50125](https://github.com/BerriAI/litellm/issues/50125#issuecomment-7848022945): *"Thanks for building a harness for this, it made the check straightforward."* |
-| **AtomDB, PyCI, docling** | 10 bug fixes merged by their maintainers: 8 in [AtomDB](https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged), 1 in [PyCI](https://github.com/theochem/PyCI/pull/116), 1 in [docling](https://github.com/docling-project/docling/pull/5462). |
-| **wirecheck** | Four outside contributors sent five pull requests. All five are in [0.2.0](https://github.com/NAMAN-VERMA-02/wirecheck/releases/tag/v0.2.0). |
+<table>
+<tr><td width="22%" valign="top"><b>LiteLLM</b></td><td valign="top">A collaborator ran capproof on their code and confirmed two budget bugs, <a href="https://github.com/BerriAI/litellm/issues/50124#issuecomment-7848021789">50124</a> and <a href="https://github.com/BerriAI/litellm/issues/50125#issuecomment-7848022945">50125</a>: <i>"Thanks for building a harness for this, it made the check straightforward."</i></td></tr>
+<tr><td width="22%" valign="top"><b>AtomDB, PyCI, docling</b></td><td valign="top">10 bug fixes merged by their maintainers: 8 in <a href="https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged">AtomDB</a>, 1 in <a href="https://github.com/theochem/PyCI/pull/116">PyCI</a>, 1 in <a href="https://github.com/docling-project/docling/pull/5462">docling</a>.</td></tr>
+<tr><td width="22%" valign="top"><b>wirecheck</b></td><td valign="top">Four outside contributors sent five pull requests. All five are in <a href="https://github.com/NAMAN-VERMA-02/wirecheck/releases/tag/v0.2.0">0.2.0</a>.</td></tr>
+</table>
 
 **Also built:** [TableTap](https://github.com/NAMAN-VERMA-02/tabletap), QR ordering with a live kitchen screen ([demo](https://tabletap-blush-phi.vercel.app)), and [tokentax](https://naman-verma-02.github.io/tokentax/), which measures what Indian languages cost in tokens. Hinglish typed by people takes 1.36x the tokens of English on GPT-4o.
 
