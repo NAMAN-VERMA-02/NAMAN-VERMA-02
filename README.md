@@ -19,6 +19,8 @@
 
 **10 bug fixes merged upstream:** 8 in [AtomDB](https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged), 1 in [PyCI](https://github.com/theochem/PyCI/pull/116), 1 in IBM's [docling](https://github.com/docling-project/docling/pull/5462).
 
+**Bug confirmed in LiteLLM:** I measured a session budget leak where 30 parallel calls billed 3x the cap. A maintainer [credited the numbers](https://github.com/BerriAI/litellm/issues/34732#issuecomment-7824202386) and reproduced the bug on main.
+
 Third-year CS at KIET, Ghaziabad. Looking for a backend or AI infrastructure internship.
 
 **[Portfolio](https://portfolio-naman-fbbb.vercel.app) · [Résumé](https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/naman-verma-851545328) · [All pull requests](https://github.com/search?q=author%3ANAMAN-VERMA-02+type%3Apr+-user%3ANAMAN-VERMA-02&type=pullrequests)**
