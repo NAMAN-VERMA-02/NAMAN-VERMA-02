@@ -1,4 +1,4 @@
-<a href="https://portfolio-naman-fbbb.vercel.app"><img src="assets/house-day.webp" width="100%" alt="A small 3D house with NAMAN VERMA on the roof. In each of its four rooms the same robot is put to the test: a coin jar fills past its limit (capproof), a boxing glove punches a server (mcpfuzz), a ghost copy repeats a run and slips (agentreplay), and a wrong line of code lights up (wirecheck)."></a>
+<a href="https://naman-verma-dev.vercel.app"><img src="assets/house-day.webp" width="100%" alt="A small 3D house with NAMAN VERMA on the roof. In each of its four rooms the same robot is put to the test: a coin jar fills past its limit (capproof), a boxing glove punches a server (mcpfuzz), a ghost copy repeats a run and slips (agentreplay), and a wrong line of code lights up (wirecheck)."></a>
 
 **Four rooms, four ways an AI agent can let you down:**
 
@@ -28,4 +28,4 @@ go run github.com/NAMAN-VERMA-02/capproof/cmd/capproof@latest demo
 
 Third-year CS at KIET, Ghaziabad. **Looking for a backend or AI infrastructure internship.**
 
-**[Portfolio](https://portfolio-naman-fbbb.vercel.app) · [Résumé](https://portfolio-naman-fbbb.vercel.app/Naman_Verma_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/naman-verma-851545328) · [All pull requests](https://github.com/search?q=author%3ANAMAN-VERMA-02+type%3Apr+-user%3ANAMAN-VERMA-02&type=pullrequests)**
+**[Portfolio](https://naman-verma-dev.vercel.app) · [Résumé](https://naman-verma-dev.vercel.app/Naman_Verma_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/naman-verma-851545328) · [All pull requests](https://github.com/search?q=author%3ANAMAN-VERMA-02+type%3Apr+-user%3ANAMAN-VERMA-02&type=pullrequests)**
