@@ -12,7 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/top-portrait-light.svg"><img src="assets/top-portrait.svg" width="420" alt=""></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait.png"><img src="assets/portrait.webp" align="right" width="38%" alt="A swordsman in a dark robe looks back over the shoulder with one red eye, hair moving in the wind."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait.png"><img src="assets/portrait.webp" align="right" width="44%" alt="A swordsman in a dark robe closes and opens one glowing red eye, hair moving in the wind."></picture>
 
 I'm **Naman**, third-year CS at KIET, Ghaziabad.
 

@@ -1,5 +1,5 @@
 """Draws the README loops in assets/: an ink night room, one wide scene per project, and the portrait set in motion.
-Run: python art.py for the dark set, python art.py light for the light one. Add draft for two test frames. Needs Chrome, ffmpeg, Pillow, numpy, OpenCV."""
+Run: python art.py for the dark set, python art.py light for the light one. Add draft for one frame, or portrait to redraw only that. Needs Chrome, ffmpeg, Pillow, numpy, OpenCV."""
 import functools, math, pathlib, subprocess, sys, tempfile
 import cv2
 import numpy as np
@@ -218,51 +218,89 @@ def name(im, t):
     return im
 
 
+# the open eye in portrait-source*.webp, as (x, upper edge, lower edge) on the 1254 px picture
+EYE = ([(725, 285, 290), (740, 285, 301), (760, 288, 308.5), (775, 295, 311), (788, 304, 316)] if LIGHT else
+       [(731, 285, 286), (745, 285, 296), (760, 289, 306), (775, 296, 310), (788, 307, 316)])
+
+
+def closed(px, shut):
+    """The picture with the eyelid lowered: the lash line slides down and plain skin follows it."""
+    x0, x1, top = EYE[0][0], EYE[-1][0], 250
+    xs = np.arange(x0, x1 + 1)
+    up, lo = (np.interp(xs, [e[0] for e in EYE], [e[k] for e in EYE]) for k in (1, 2))
+    lash = 10  # height of the lash band
+    my, mx = np.mgrid[top:330, x0:x1 + 1].astype("float32")
+    drop = shut * (lo - up)
+    out, area = px.copy(), px[top:330, x0:x1 + 1]
+    moved = cv2.remap(px, mx, (my - drop).astype("float32"), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    skin = np.median(px[318:340, 735:756].reshape(-1, 3), 0)
+    shade = 1 - .16 * np.clip((my - up + lash) / 24, 0, 1)[..., None]  # the lid curves away from the light
+    soft = lambda v: np.clip(v + .5, 0, 1)[..., None]
+    under, lid_, band = soft(my - up - drop), soft(my - up + lash), soft(my - (up - lash + drop))
+    new = area * (1 - lid_) + lid_ * ((1 - band) * skin * shade + band * moved)
+    out[top:330, x0:x1 + 1] = np.where(shut > 0, new * (1 - under) + area * under, area)
+    return out
+
+
+def lid(i):
+    """How far the eye is shut at frame i of 60: a slow close, a held second, a clean opening. Far from the loop's ends, so it never gets cut."""
+    v = float(np.interp(i, [17, 26, 36, 41], [0, 1, 1, 0]))
+    return round(v * v * (3 - 2 * v) * 10) / 10
+
+
+BIG, CROP = 836, (117, 0, 717, 600)  # drawn large, then cut in close on the face
+
+
 @functools.cache
-def drift(size):
-    """How far each part of the picture may move, in pixels: hair, smoke, robe, eyelid."""
-    px = np.asarray(Image.open(SOURCE).convert("RGB").resize((size, size), Image.LANCZOS), "float32")
-    s = size / 1254
-    y, x = (np.mgrid[0:size, 0:size] / s).astype("float32")
+def face(shut):
+    px = closed(np.asarray(Image.open(SOURCE).convert("RGB"), "float32"), shut)
+    return cv2.resize(px, (BIG, BIG), interpolation=cv2.INTER_AREA)
+
+
+@functools.cache
+def drift():
+    """How far each part of the picture may move, in pixels: hair, smoke, robe."""
+    px, s = face(0.0), BIG / 1254
+    y, x = (np.mgrid[0:BIG, 0:BIG] / s).astype("float32")
     step = lambda v, lo, hi: np.clip((v - lo) / (hi - lo), 0, 1) ** 2 * (3 - 2 * np.clip((v - lo) / (hi - lo), 0, 1))
     blob = lambda cx, cy, rx, ry: np.exp(-((x - cx) / rx) ** 2 - ((y - cy) / ry) ** 2)
     hair = (blob(975, 400, 75, 210) + blob(240, 440, 95, 120) + blob(950, 130, 120, 70) + .8 * blob(330, 170, 90, 90)
             + .7 * blob(380, 600, 50, 70) + .45 * blob(600, 440, 70, 70)).clip(0, 1) * (1.25 if LIGHT else 1 - step(np.hypot(x - 635, y - 370), 440, 520))
     pale = ((px.max(2) > 105) & (px.max(2) - px.min(2) < 40)).astype("float32")
     zone = ((x < 200) & (y < 500)) | ((x > 815) & (y > 440) & (y < 1190) & ((x > 1000) | (y > 640)))
-    wisps = cv2.GaussianBlur(pale * zone, (0, 0), 26 * s) * 2.6
-    wisps = wisps.clip(0, 1) * (1 - blob(850, 1060, 110, 170)).clip(0, 1)
+    wisps = (cv2.GaussianBlur(pale * zone, (0, 0), 26 * s) * 2.6).clip(0, 1) * (1 - blob(850, 1060, 110, 170)).clip(0, 1)
     edge = step(np.minimum(np.minimum(x, 1254 - x), y), 0, 70)  # nothing moves at the border, so nothing smears
     wisps = wisps * edge * (not LIGHT)
     robe = step(y, 620, 1254) * step(1254 - y, 0, 60)
-    lid = np.exp(-((x - 760) / 46) ** 4 - ((y - 298) / 30) ** 4)
     red = np.clip((px[..., 0] - 1.9 * px[..., 1]) / 90, 0, 1)[..., None]
-    return px, s, x, y, hair, wisps, robe, lid, red
+    return s, x, y, hair, wisps, robe, red
 
 
-def portrait(size, t):
-    """Naman's own picture, set in motion: wind in the hair, moving smoke, breath, a blink, embers."""
-    px, s, x, y, hair, wisps, robe, lid, red = drift(size)
+def portrait(i):
+    """Naman's own picture, set in motion: the eye closes and opens, wind in the hair, moving smoke, breath, embers."""
+    (s, x, y, hair, wisps, robe, red), t, shut = drift(), i / N, lid(i)
     tau = 2 * np.pi
     gust = np.sin(tau * (2 * t - y / 420 + x / 900)) + .45 * np.sin(tau * (3 * t - y / 230 + .3))
     curl = tau * (t - y / 520 + x / 700)
-    blink = {40: .55, 41: 1, 42: 1, 43: .55}.get(round(t * N), 0)
-    dx = 8 * hair * gust + 17 * wisps * np.sin(curl)
-    dy = 3 * hair * np.cos(tau * (2 * t - x / 380)) + 13 * wisps * np.cos(curl * 1.0 + .8) + 5 * robe * np.sin(tau * t) + 30 * blink * lid
-    a = cv2.remap(px, ((x - dx) * s).astype("float32"), ((y - dy) * s).astype("float32"), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-    glow = Image.new("RGB", (size, size))
-    d, p = ImageDraw.Draw(glow), (.5 + .5 * wave(t, 1, -.25)) * (1 - blink)
-    d.ellipse([v * s for v in (734, 280, 782, 312)], fill=(int(150 * p), int(6 * p), int(6 * p)))
-    d.polygon([v * s for v in (758, 290, 762, 302, 980, 262)], fill=(int(120 * p), 0, 0))
-    a = a * (1 + .16 * wave(t) * red * (not LIGHT)) + np.asarray(glow.filter(ImageFilter.GaussianBlur(9 * s)), "float32")
+    dx = 12 * hair * gust + 19 * wisps * np.sin(curl)
+    dy = 5 * hair * np.cos(tau * (2 * t - x / 380)) + 15 * wisps * np.cos(curl + .8) + 7 * robe * np.sin(tau * t)
+    a = cv2.remap(face(shut), ((x - dx) * s).astype("float32"), ((y - dy) * s).astype("float32"), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    flare = max(0, 1 - abs(i - 41) / (4 if i < 41 else 13)) if i > 37 else 0  # the eye burns brightest as it opens
+    glow, core = (Image.new("RGB", (BIG, BIG)) for _ in (0, 1))
+    p = (.35 + .15 * wave(t) + .9 * flare) * (1 - shut)
+    ImageDraw.Draw(glow).ellipse([v * s for v in (722, 268, 794, 326)], fill=(int(170 * p), int(8 * p), int(8 * p)))
+    ImageDraw.Draw(glow).polygon([v * s for v in (756, 286, 762, 306, 760 + 215 * min(1, p), 272)], fill=(int(190 * p), int(10 * p), int(10 * p)))
+    ImageDraw.Draw(core).ellipse([v * s for v in (738, 287, 772, 309)], fill=(int(150 * p), int(20 * p), int(20 * p)))
+    light = (1 - .22 * shut * (not LIGHT)) * (1 + (.10 * wave(t) + .22 * flare) * red * (not LIGHT))
+    a = a * light + np.asarray(glow.filter(ImageFilter.GaussianBlur(13 * s)), "float32") + np.asarray(core.filter(ImageFilter.GaussianBlur(5 * s)), "float32")
     im = Image.fromarray(a.clip(0, 255).astype("uint8"))
     spark = Image.new("L", im.size)
     d = ImageDraw.Draw(spark)
-    for i in range(16):
-        ex, ey, r, k = ember(t, i, size, size)
-        d.ellipse((ex - r * 1.2, ey - r * .7, ex + r * 1.2, ey + r * .7), fill=int(255 * k))
+    for k in range(16):
+        ex, ey, r, o = ember(t, k, BIG, BIG)
+        d.ellipse((ex - r * 1.3, ey - r * .8, ex + r * 1.3, ey + r * .8), fill=int(255 * o))
     im.paste(Image.new("RGB", im.size, RED if LIGHT else "#e0272c"), (0, 0), spark)
-    return im
+    return im.crop(CROP)
 
 
 def main():
@@ -276,22 +314,23 @@ def main():
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         tmp = pathlib.Path(tmp)
         moon(tmp / "moon.png")
-        keep = lambda im, tool, i: im.save(tmp / f"{tool}-{i:02d}.png", compress_level=1)
-        for batch in [steps[i:i + 6] for i in range(0, len(steps), 6)]:
+        keep = lambda im, tool, i: im.save(tmp / f"{tool}-{i:03d}.png", compress_level=1)
+        only = "portrait" in sys.argv
+        for batch in [] if only else [steps[i:i + 6] for i in range(0, len(steps), 6)]:
             sheet = shoot("".join(map(page, batch)), 1600, row * len(batch), tmp, "sheet")
             for k, i in enumerate(batch):
                 cut = lambda y, h: sheet.crop((0, k * row + y, 1600, k * row + y + h))
                 keep(grain(name(cut(0, 500), i / N)), "room", i)
                 for j, tool in enumerate(TOOLS):
                     keep(grain(cut(500 + 360 * j, 360)).resize((1280, 288), Image.LANCZOS), tool, i)
-        for i in steps:
-            keep(portrait(600, i / N), "portrait", i)
-        for tool in ("room", *TOOLS, "portrait"):
-            Image.open(tmp / f"{tool}-{STILL:02d}.png").save(OUT / f"{tool}{end}.png", optimize=True)
+        for k in [STILL * 2] if draft else range(N * 2):  # twice the frames of the rest, so the eyelid moves smoothly
+            keep(portrait(k / 2), "portrait", k)
+        for tool in ("portrait",) if only else ("room", *TOOLS, "portrait"):
+            Image.open(tmp / f"{tool}-{STILL * (1 + (tool == 'portrait')):03d}.png").save(OUT / f"{tool}{end}.png", optimize=True)
             if not draft:
                 loop = OUT / f"{tool}{end}.webp"
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(1000 // MS), "-i", str(tmp / f"{tool}-%02d.png"),
-                                "-c:v", "libwebp_anim", "-pix_fmt", "yuv420p", "-quality", "88", "-compression_level", "3", "-loop", "0", str(loop)], check=True)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(1000 // MS * (1 + (tool == "portrait"))), "-i", str(tmp / f"{tool}-%03d.png"),
+                                "-c:v", "libwebp_anim", "-pix_fmt", "yuv420p", "-quality", "80" if tool == "portrait" else "88", "-compression_level", "3", "-loop", "0", str(loop)], check=True)
                 assert Image.open(loop).n_frames > N // 2  # ffmpeg merges frames that do not change
 
 
