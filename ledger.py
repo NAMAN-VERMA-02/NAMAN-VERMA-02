@@ -34,13 +34,13 @@ def draw(merged, theme):
     rows = sorted(merged.items(), key=lambda kv: -kv[1])
     half, body = (len(rows) + 1) // 2, ""
     for i, (repo, n) in enumerate(rows):
-        x, y = (52, 104 + i * 40) if i < half else (640, 104 + (i - half) * 40)
+        x, y = (52, 122 + i * 50) if i < half else (640, 122 + (i - half) * 50)
         body += f'<text x="{x}" y="{y+6}" fill="{text}" font-size="19">{repo.split("/")[1]}</text><text x="{x+156}" y="{y+6}" fill="{strong}" font-size="19" font-weight="700" text-anchor="end">{n}</text><g class="c" fill="{red}">{cuts(n, x + 182, y)}</g>'
-    h, total = 104 + half * 40 + 1, sum(merged.values())
+    h, total = 122 + half * 50 + 14, sum(merged.values())
     label = f"{total} pull requests merged upstream: " + ", ".join(f"{r} {n}" for r, n in rows)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {h}" role="img" aria-label="{label}"><title>{label}</title>
 <style>text{{font-family:Consolas,ui-monospace,SFMono-Regular,Menlo,monospace}}.c path{{animation:c 9s infinite backwards}}@keyframes c{{0%{{opacity:0;transform:translate(8px,-14px)}}3%,94%{{opacity:1;transform:none}}100%{{opacity:0}}}}@media(prefers-reduced-motion:reduce){{.c path{{animation:none}}}}</style>
-<rect width="1000" height="{h}" fill="{ink}"/><path d="M52 44h34" stroke="{red}" stroke-width="3"/><text x="102" y="51" fill="{text}" font-size="19" letter-spacing="2">{total} MERGED UPSTREAM</text>{body}</svg>'''
+<rect width="1000" height="{h}" fill="{ink}"/><path d="M52 56h34" stroke="{red}" stroke-width="3"/><text x="102" y="63" fill="{text}" font-size="19" letter-spacing="2">{total} MERGED UPSTREAM</text>{body}</svg>'''
 
 
 if __name__ == "__main__":

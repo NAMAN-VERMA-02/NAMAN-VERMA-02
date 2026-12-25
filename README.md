@@ -12,7 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/top-portrait-light.svg"><img src="assets/top-portrait.svg" width="420" alt=""></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait.png"><img src="assets/portrait.webp" align="right" width="48%" alt="A swordsman in a dark robe closes and opens one glowing red eye, hair moving in the wind."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait.png"><img src="assets/portrait.webp" align="right" width="44%" alt="A swordsman in a dark robe closes and opens one glowing red eye, hair moving in the wind."></picture>
 
 I'm **Naman**, third-year CS at KIET, Ghaziabad.
 
@@ -33,7 +33,7 @@ Open to **backend and AI infrastructure internships**.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/top-play-light.svg"><img src="assets/top-play.svg" width="420" alt=""></picture>
 
-https://github.com/user-attachments/assets/37e47bff-e062-480d-9be0-d2cc3c53e9eb
+https://github.com/user-attachments/assets/6238e85c-b959-46c3-bf23-5586f0ec660b
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/end-play-light.svg"><img src="assets/end-play.svg" width="100%" alt=""></picture>
 

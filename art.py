@@ -248,7 +248,7 @@ def lid(i):
     return round(v * v * (3 - 2 * v) * 10) / 10
 
 
-BIG, CROP = 836, (60, 12, 800, 532)  # drawn large, then cut wide around the face
+BIG, CROP = 836, (117, 0, 717, 600)  # drawn large, then cut in close on the face
 
 
 @functools.cache
