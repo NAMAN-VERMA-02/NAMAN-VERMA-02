@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night shift · Naman Verma</title>
+<style>
+  body { margin: 0; min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 28px; background: #0b0a0a; color: #b8aca8; font: 16px/1.5 Consolas, ui-monospace, Menlo, monospace; }
+  img { display: block; width: min(100vw, 1600px); }
+  .bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px; padding: 0 16px 24px; }
+  button { min-width: 132px; padding: 12px 24px; border: 0; background: #b4191d; color: #fff; font: inherit; cursor: pointer; }
+  button:hover { background: #d32227; }
+  label { display: flex; align-items: center; gap: 10px; }
+  input { width: 130px; accent-color: #d32227; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid #d8cecb; outline-offset: 3px; }
+</style>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/room.png"><img src="../assets/room.webp" alt="Naman Verma's night room: monitors under a red moon and a cat asleep on the desk"></picture>
+<div class="bar">
+  <button id="play">Play</button>
+  <label>Volume <input id="vol" type="range" min="0" max="1" step="0.01" value="0.7"></label>
+  <a href="https://github.com/NAMAN-VERMA-02">Back to GitHub</a>
+</div>
+<script>
+  const LOOP = 64, button = document.getElementById("play"), vol = document.getElementById("vol");
+  let ctx, gain, track, next = 0;
+  // Each pass starts LOOP seconds after the last one, so its tail rings into the next.
+  function queue() {
+    while (track && ctx.state === "running" && next - ctx.currentTime < 20) {
+      const s = ctx.createBufferSource();
+      s.buffer = track; s.connect(gain); s.start(next); next += LOOP;
+    }
+  }
+  vol.oninput = () => gain?.gain.setTargetAtTime(+vol.value, ctx.currentTime, .1);
+  button.onclick = async () => {
+    try {
+      if (!track) {
+        button.disabled = true; button.textContent = "Loading";
+        ctx ??= new AudioContext(); gain ??= ctx.createGain(); gain.connect(ctx.destination);
+        const file = await fetch("night.mp3");
+        if (!file.ok) throw new Error(file.status);
+        track = await ctx.decodeAudioData(await file.arrayBuffer());
+        gain.gain.setValueAtTime(0, ctx.currentTime); gain.gain.setTargetAtTime(+vol.value, ctx.currentTime, 1);
+        await ctx.resume(); next = ctx.currentTime + .1; setInterval(queue, 1000);
+      } else await (ctx.state === "running" ? ctx.suspend() : ctx.resume());
+      queue(); button.textContent = ctx.state === "running" ? "Pause" : "Play";
+    } catch { button.textContent = "Try again"; }
+    button.disabled = false;
+  };
+</script>
+</html>
