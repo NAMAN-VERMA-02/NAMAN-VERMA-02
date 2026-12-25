@@ -1,33 +1,62 @@
-<a href="https://naman-verma-dev.vercel.app"><img src="assets/house-day.webp" width="100%" alt="A small 3D house with NAMAN VERMA on the roof. In each of its four rooms the same robot is put to the test: a coin jar fills past its limit (capproof), a boxing glove punches a server (mcpfuzz), a ghost copy repeats a run and slips (agentreplay), and a wrong line of code lights up (wirecheck)."></a>
+<picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/room-light.png"><source media="(prefers-color-scheme: light)" srcset="assets/room-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/room.png"><img src="assets/room.webp" width="100%" alt="Naman Verma, backend and AI infrastructure. A red moon behind three monitors, a sword against the desk, and a cat asleep beside the screens."></picture>
 
-**Four rooms, four ways an AI agent can let you down:**
+<p align="center">
+<a href="https://naman-verma-dev.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-B4191D?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://naman-verma-dev.vercel.app/Naman_Verma_CV.pdf"><img src="https://img.shields.io/badge/RESUME-2A2526?style=for-the-badge" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/naman-verma-851545328"><img src="https://img.shields.io/badge/LINKEDIN-2A2526?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
-- **It spends more than you allowed.** [capproof](https://github.com/NAMAN-VERMA-02/capproof) breaks LLM gateways on purpose and keeps its own bill. In its test, LiteLLM 1.115.0 let $0.0135 through a $0.0045 session cap.
-- **Its tools get turned against it.** [mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz) attacks MCP servers inside a container. A hole counts only with proof: the secret it planted comes back, or its command ran.
-- **It quietly starts behaving differently.** [agentreplay](https://github.com/NAMAN-VERMA-02/agentreplay) records a run once, replays it offline, and fails CI when the tools or arguments change. Tested with the real Claude Code CLI.
-- **It says "done" when it is not.** [wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck) compares the change with the whole repo: made-up methods, broken callers, tests that never ran. Run on 448 real agent pull requests, it found 21 errors in 14 of them, each checked by hand ([method and limits](https://github.com/NAMAN-VERMA-02/wirecheck/blob/main/docs/EVALUATION.md)).
+<br>
 
-Try two of them now. No API key:
+## On watch
 
-```bash
-pip install wirecheck && wirecheck demo
-go run github.com/NAMAN-VERMA-02/capproof/cmd/capproof@latest demo
-```
+<picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/portrait-light.png"><source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait.png"><img src="assets/portrait.webp" align="right" width="38%" alt="A swordsman in a dark robe looks back over the shoulder with one red eye, hair moving in the wind."></picture>
 
-Want to help? There are [small issues for a first pull request](https://github.com/search?q=user%3ANAMAN-VERMA-02+is%3Aopen+label%3A%22good+first+issue%22&type=issues), each with the file to change and how to test it.
+I'm **Naman**, third-year CS at KIET, Ghaziabad.
 
-### Checked by other people
+Agents say *done*.<br>
+Gateways say *capped*.<br>
+**I check.**
 
-<table>
-<tr><td width="22%" valign="top"><b>LiteLLM</b></td><td valign="top">A collaborator ran capproof on their code and confirmed two budget bugs, <a href="https://github.com/BerriAI/litellm/issues/50124#issuecomment-7848021789">50124</a> and <a href="https://github.com/BerriAI/litellm/issues/50125#issuecomment-7848022945">50125</a>: <i>"Thanks for building a harness for this, it made the check straightforward."</i></td></tr>
-<tr><td width="22%" valign="top"><b>AtomDB, PyCI, docling</b></td><td valign="top">10 bug fixes merged by their maintainers: 8 in <a href="https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged">AtomDB</a>, 1 in <a href="https://github.com/theochem/PyCI/pull/116">PyCI</a>, 1 in <a href="https://github.com/docling-project/docling/pull/5462">docling</a>.</td></tr>
-<tr><td width="22%" valign="top"><b>wirecheck</b></td><td valign="top">Five outside contributors, <a href="https://github.com/NAMAN-VERMA-02/wirecheck/pulls?q=is%3Apr+is%3Amerged">seven merged pull requests</a>.</td></tr>
-</table>
+Go · Python · TypeScript<br>
+React · PostgreSQL · MongoDB · Docker
 
-**Also built:** [TableTap](https://github.com/NAMAN-VERMA-02/tabletap), QR ordering with a live kitchen screen ([demo](https://tabletap-blush-phi.vercel.app)), and [tokentax](https://naman-verma-02.github.io/tokentax/), which measures what Indian languages cost in tokens. Hinglish typed by people takes 1.36x the tokens of English on GPT-4o.
+Open to **backend and AI infrastructure internships**.
 
-**Stack:** Go, Python, TypeScript, React, Node.js, MongoDB, PostgreSQL, Docker, GitHub Actions.
+<br clear="right"><br>
 
-Third-year CS at KIET, Ghaziabad. **Looking for a backend or AI infrastructure internship.**
+<a href="https://naman-verma-02.github.io/NAMAN-VERMA-02/night/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/play-light.svg"><img src="assets/play.svg" width="100%" alt="Play the night: calm music to go with the room, opens a new page"></picture></a>
 
-**[Portfolio](https://naman-verma-dev.vercel.app) · [Résumé](https://naman-verma-dev.vercel.app/Naman_Verma_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/naman-verma-851545328) · [All pull requests](https://github.com/search?q=author%3ANAMAN-VERMA-02+type%3Apr+-user%3ANAMAN-VERMA-02&type=pullrequests)**
+<br>
+
+## Four blades
+
+<a href="https://github.com/NAMAN-VERMA-02/wirecheck"><picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/wirecheck-light.png"><source media="(prefers-color-scheme: light)" srcset="assets/wirecheck-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/wirecheck.png"><img src="assets/wirecheck.webp" width="100%" alt="wirecheck: a red line reads some code and cuts through the line that is wrong"></picture></a>
+
+The agent says it finished. **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)** reads the whole repo and answers back.<br>21 errors found in 14 of 448 real agent pull requests.
+
+<br>
+
+<a href="https://github.com/NAMAN-VERMA-02/capproof"><picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/capproof-light.png"><source media="(prefers-color-scheme: light)" srcset="assets/capproof-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/capproof.png"><img src="assets/capproof.webp" width="100%" alt="capproof: bars of spend climb past a dashed cap line as a red sun rises"></picture></a>
+
+Every budget holds until something hits it. **[capproof](https://github.com/NAMAN-VERMA-02/capproof)** hits it.<br>LiteLLM confirmed two budget bugs it found: [50124](https://github.com/BerriAI/litellm/issues/50124#issuecomment-7848021789), [50125](https://github.com/BerriAI/litellm/issues/50125#issuecomment-7848022945).
+
+<br>
+
+<a href="https://github.com/NAMAN-VERMA-02/mcpfuzz"><picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/mcpfuzz-light.png"><source media="(prefers-color-scheme: light)" srcset="assets/mcpfuzz-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/mcpfuzz.png"><img src="assets/mcpfuzz.webp" width="100%" alt="mcpfuzz: blades fly at a server, which shakes on every hit"></picture></a>
+
+**[mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz)** attacks MCP servers inside a container.<br>No proof, no hole.
+
+<br>
+
+<a href="https://github.com/NAMAN-VERMA-02/agentreplay"><picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/agentreplay-light.png"><source media="(prefers-color-scheme: light)" srcset="assets/agentreplay-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/agentreplay.png"><img src="assets/agentreplay.webp" width="100%" alt="agentreplay: a cassette plays with two red moons for reels"></picture></a>
+
+**[agentreplay](https://github.com/NAMAN-VERMA-02/agentreplay)** records an agent once and replays it offline.<br>If its moves change, CI fails.
+
+<br>
+
+## Away from home
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/ledger-light.svg"><img src="assets/ledger.svg" width="100%" alt="Pull requests merged upstream, drawn as red cuts for each project"></picture>
+
+[toqito](https://github.com/vprusso/toqito/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged) · [AtomDB](https://github.com/theochem/AtomDB/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged) · [chunkhound](https://github.com/chunkhound/chunkhound/pulls?q=is%3Apr+author%3ANAMAN-VERMA-02+is%3Amerged) · [typeshed](https://github.com/python/typeshed/pull/17427) · [docling](https://github.com/docling-project/docling/pull/5462) · [PyCI](https://github.com/theochem/PyCI/pull/116)
